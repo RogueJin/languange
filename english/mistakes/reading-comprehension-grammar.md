@@ -25,3 +25,4 @@
 | Date | Result | Notes |
 |------|--------|-------|
 | 2026-05-04 | ❌ Mistakes made | Reading comprehension: verb choice, conjunctions, sentence structure, prepositions |
+| 2026-05-08 | ⚠️ Close | Core issue (since/so) fixed, but new error: "the one-fifth" → should be "roughly one-fifth" |
