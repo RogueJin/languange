@@ -1,0 +1,252 @@
+1
+00:00:00,020 --> 00:00:02,900
+Sports teams around the world are sold for record sums.
+
+2
+00:00:02,900 --> 00:00:10,780
+More records are being set in how much those teams and their leagues can earn for showing their games on TV and streaming platforms.
+
+3
+00:00:11,420 --> 00:00:14,260
+For fans, it means more expensive subscriptions.
+
+4
+00:00:14,960 --> 00:00:19,160
+But are they sustainable when we're feeling the squeeze from the rising cost of living?
+
+5
+00:00:19,820 --> 00:00:23,680
+I've been finding out from one of the world's top TV sports rights executives.
+
+6
+00:00:24,500 --> 00:00:26,260
+Daniel Cohen, welcome to Talking Business.
+
+7
+00:00:26,380 --> 00:00:27,220
+Good to have you here.
+
+8
+00:00:27,320 --> 00:00:32,000
+And it feels like record investment, record amounts of money in professional sport right now.
+
+9
+00:00:32,100 --> 00:00:38,120
+Your research suggesting $66.2 billion in just sports media rights alone.
+
+10
+00:00:38,700 --> 00:00:40,520
+Where is all that interest coming from?
+
+11
+00:00:40,520 --> 00:00:42,020
+Ben, it's always been there.
+
+12
+00:00:42,020 --> 00:00:50,160
+But what's happened is partly technology and the world getting smaller through that has led to a sports boom.
+
+13
+00:00:50,400 --> 00:00:52,620
+And it led to a sports boom in accessibility.
+
+14
+00:00:53,360 --> 00:01:04,160
+And so a lot of that growth is coming from accessibility, being able to watch wherever, whenever you want, short form, long form, and sports growing globally.
+
+15
+00:01:04,620 --> 00:01:07,080
+And that is connecting people and growing fandom.
+
+16
+00:01:07,080 --> 00:01:15,540
+But explain that connection, if you will, between the amount of money that investors are paying for these clubs in all sorts of sports.
+
+17
+00:01:15,540 --> 00:01:17,960
+That's everything from the NFL to the English Premier League.
+
+18
+00:01:19,320 --> 00:01:21,920
+And then where they recoup their money.
+
+19
+00:01:22,240 --> 00:01:24,840
+Is that what's driving the sports rise?
+
+20
+00:01:25,000 --> 00:01:25,680
+Yeah, absolutely.
+
+21
+00:01:25,920 --> 00:01:29,580
+So to the point of the valuation of some of these sports franchises.
+
+22
+00:01:29,740 --> 00:01:35,300
+Well, first and foremost, sports are finally being looked at as an investable asset class.
+
+23
+00:01:35,300 --> 00:01:37,460
+They were trophy pieces.
+
+24
+00:01:37,620 --> 00:01:41,100
+Second piece is the fact that there's this scarcity effect.
+
+25
+00:01:41,460 --> 00:01:47,680
+Unlike any other commodity out there, there is truly only 30 of these types of teams in a certain league.
+
+26
+00:01:48,060 --> 00:01:53,020
+And the third is it is truly an anti-AI bet right now.
+
+27
+00:01:53,020 --> 00:02:05,940
+So if you are looking at where to put your billions of dollars into something that isn't necessarily chip driven or AI driven, sports teams and sports IP is the best answer.
+
+28
+00:02:06,320 --> 00:02:06,440
+Yeah.
+
+29
+00:02:06,520 --> 00:02:11,740
+And right now, you'd argue that's a bold claim to make that anything is AI proof.
+
+30
+00:02:11,960 --> 00:02:13,420
+But I understand the logic.
+
+31
+00:02:13,540 --> 00:02:18,120
+There's still a need for and a desire for people to want to watch live sport.
+
+32
+00:02:18,280 --> 00:02:20,200
+And crucially, that element is live.
+
+33
+00:02:20,280 --> 00:02:21,440
+They're watching it in real time.
+
+34
+00:02:21,440 --> 00:02:24,700
+It's not necessarily something that you watch later or catch up on.
+
+35
+00:02:25,460 --> 00:02:26,880
+You're absolutely right.
+
+36
+00:02:27,000 --> 00:02:32,240
+And look at where the streaming world has taken us to something called a subscription video on demand.
+
+37
+00:02:32,680 --> 00:02:34,300
+But you can't do that for sports.
+
+38
+00:02:34,940 --> 00:02:38,580
+Sports needs to be consumed real time and live.
+
+39
+00:02:38,580 --> 00:02:43,800
+And it's the only piece of content I think that truly draws crowds.
+
+40
+00:02:44,040 --> 00:02:52,700
+And those communities then spend money, whether that be through the form of retail, merchandise, licensing, advertising, etc, etc.
+
+41
+00:02:52,900 --> 00:02:54,620
+So it really does galvanize.
+
+42
+00:02:54,840 --> 00:03:01,580
+You have an emotional tie, unlike perhaps watching a piece of drama programming.
+
+43
+00:03:01,580 --> 00:03:05,580
+And Daniel, what would you say is the biggest threat to your industry?
+
+44
+00:03:05,860 --> 00:03:11,180
+Now, I know that illegal streaming of sports is a problem and one that is growing.
+
+45
+00:03:11,420 --> 00:03:12,840
+Is that a problem for you?
+
+46
+00:03:13,220 --> 00:03:17,140
+Yeah, I would say on a global scale, piracy is a major concern.
+
+47
+00:03:17,140 --> 00:03:28,900
+I think the other piece that you have to be concerned about is generally the next generation of how they consume content.
+
+48
+00:03:29,620 --> 00:03:39,760
+75% of, at least in the U.S., kids ages 12 to 18 who consume sport are doing so on a handheld device.
+
+49
+00:03:39,760 --> 00:03:58,160
+If we're not making that sport accessible to where they are and through the platforms in which they use, then we're the ones to blame for drops in viewership, drops in interest, decreases in spend on merchandise and jerseys, ticket sales.
+
+50
+00:03:58,600 --> 00:04:02,100
+And we need to keep that top of mind where the next generation is consuming.
+
+51
+00:04:02,380 --> 00:04:08,460
+So I do think we're going to get back to a place where there will be fewer subscriptions needed.
+
+52
+00:04:08,460 --> 00:04:11,460
+And Daniel, you're at Sportel there in Monaco.
+
+53
+00:04:12,160 --> 00:04:15,420
+That's the meeting of all the sports industry bosses and broadcasters.
+
+54
+00:04:15,960 --> 00:04:27,540
+I wonder whether those bosses understand some of the frustration that fans might have, because there's a real danger that by raising prices too much, you alienate the people who are ultimately paying for it.
+
+55
+00:04:28,060 --> 00:04:29,620
+Ben, that's a great question.
+
+56
+00:04:29,620 --> 00:04:38,060
+And that's, again, top of mind of one of the concerns of building and growing the sport, be it a league or an individual team moving forward.
+
+57
+00:04:38,460 --> 00:04:41,740
+But I do hear a lot of positivity coming out of Sportel here.
+
+58
+00:04:41,740 --> 00:04:51,240
+And I really am very, very bullish on leagues understanding the frustration of the fan on fragmentation.
+
+59
+00:04:51,880 --> 00:05:09,680
+I think part of that will be solved through greater consolidation at the M&A level of media companies, but also the use and continued growth of free to access short form content highlights and athlete driven content engagement that way on social platforms.
+
+60
+00:05:09,680 --> 00:05:12,440
+Daniel Cohen, really good to talk to you on the programme this week.
+
+61
+00:05:12,540 --> 00:05:12,960
+Thank you.
+
+62
+00:05:13,200 --> 00:05:14,240
+Thank you, Ben. Take care.
+
+63
+00:05:14,760 --> 00:05:17,120
+Coming up after the break, winning in the wallet.
+

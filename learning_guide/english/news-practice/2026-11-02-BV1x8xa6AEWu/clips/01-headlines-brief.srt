@@ -1,0 +1,44 @@
+1
+00:00:00,000 --> 00:00:11,180
+Hello, live from London, this is BBC News with me, Ben Brown, our latest headlines.
+
+2
+00:00:11,680 --> 00:00:17,140
+Buckingham Palace says the King will speak with unflinching honesty about slavery at
+
+3
+00:00:17,140 --> 00:00:19,920
+the forthcoming Commonwealth Leaders Summit in the Caribbean.
+
+4
+00:00:21,040 --> 00:00:28,760
+The FBI blames North Korea for the theft of more than $6 billion worth of virtual assets
+
+5
+00:00:28,760 --> 00:00:32,540
+from the crypto exchange currency company Binance.
+
+6
+00:00:36,500 --> 00:00:41,840
+Emotional scenes as Ukrainians evacuated from the Russian-occupied town of Aleshki
+
+7
+00:00:41,840 --> 00:00:47,400
+are reunited with family and friends after a brief humanitarian ceasefire.
+
+8
+00:00:48,640 --> 00:00:54,100
+Rioters loot shops in central Frankfurt as protests over the cost of living in Germany
+
+9
+00:00:54,100 --> 00:00:55,280
+turn violent.
+
+10
+00:00:55,280 --> 00:01:02,760
+And Kimi Antonelli looks set to be crowned the youngest ever Formula One champion.
+
+11
+00:01:02,920 --> 00:01:05,520
+We'll be talking to the racing legend Damon Hill.
+

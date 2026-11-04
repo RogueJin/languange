@@ -1,0 +1,106 @@
+<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>吾輩は猫である</title><style>:root{--bg:#fff;--fg:#222;--muted:#888;--accent:#07c;--card:#f6f6f6;--border:#e6e6e6}@media (prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e8e8;--muted:#93a0ad;--accent:#5aa9ff;--card:#1e222b;--border:#2b313c}}*{box-sizing:border-box}body{font-family:-apple-system,system-ui;max-width:640px;margin:0 auto;padding:16px;line-height:1.65;background:var(--bg);color:var(--fg)}h1{font-size:1.25rem}h2{font-size:1.05rem;margin-top:2em}h3{font-size:.95rem;color:var(--accent);margin-bottom:.3em}.meta{color:var(--muted);font-size:.85rem}a{color:var(--accent)}audio{width:100%;margin:.4em 0}blockquote{border-left:3px solid var(--accent);margin:.5em 0;padding-left:.8em;color:var(--muted)}details{background:var(--card);border-radius:8px;padding:.6em .8em;margin:.5em 0}summary{font-weight:600;color:var(--accent)}ol,ul{padding-left:1.4em}li{margin:.3em 0}.ts{color:var(--muted);font-size:.8rem}label{display:block;margin:.25em 0}audio{height:38px}.audiorow{display:flex;align-items:center;gap:6px}.audiorow audio{flex:1;min-width:0;margin:.2em 0}.spd{flex:none;background:var(--card);border:1px solid var(--border);color:var(--fg);border-radius:6px;padding:.3em .45em;font-size:.78rem;min-width:3.2em}.speedbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:.5em 0;font-size:.85rem;color:var(--muted)}.speedbar button{background:var(--card);border:1px solid var(--border);color:var(--fg);border-radius:6px;padding:.25em .6em}.speedbar button.on{background:var(--accent);color:#fff;border-color:var(--accent)}.chhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}.chhead h2{margin-bottom:.2em}.item{border-top:1px solid var(--border);padding:.45em 0}.item.done{border-left:3px solid #4a4;padding-left:.6em}.controls{display:flex;align-items:center;gap:.8em;margin-top:.3em}.recbtn{font-size:.95rem;padding:.35em .9em;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}.recbtn.recording{background:#d33;border-color:#d33}.donebox{font-size:.85rem;color:var(--muted)}.result{margin-top:.4em;font-size:.9rem;background:var(--card);border-radius:8px;padding:.5em .7em;display:none}button.ghost{display:inline-block;background:none;border:1px solid var(--border);color:var(--fg);border-radius:8px;padding:.35em .7em;cursor:pointer;text-decoration:none}.item.playing{outline:2px solid var(--accent);border-radius:8px}@media (min-width:768px){body{max-width:880px;font-size:1.05rem}h1{font-size:1.5rem}}</style></head><body><h1>📖 吾輩は猫である</h1><p class=meta>原著跟读 · 2 chapters</p><div class=speedbar>速度: <button data-s="0.5">0.5x</button><button data-s="0.75">0.75x</button><button data-s="1" class=on>1x</button><button data-s="1.25">1.25x</button></div><p><a id=continue class=ghost style="display:none" href="#">继续上次 →</a></p><nav><a href="#ch1">第一章</a> · <a href="#ch2">第二章</a> · </nav><div class=chhead><h2 id="ch1">第一章</h2><button class=ghost onclick='playChapter(this, ["topic-1","topic-2","topic-3"])'>▶ 连续播放本章</button></div><div class=item id="topic-1"><div class=audiorow><audio controls preload=none src="audio/01/001.mp3"></audio><button class=spd>1x</button></div><details><summary>显示原文</summary><p>吾輩は猫である。名前はまだ無い。どこで生れたかとんと見当がつかぬ。何でも薄暗いじめじめした所でニャーニャー泣いていた事だけは記憶している。</p></details><div class=controls><button class=recbtn data-item="topic-1">🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="topic-1"> done</label></div><div class=result id="r-topic-1"></div></div><div class=item id="topic-2"><div class=audiorow><audio controls preload=none src="audio/01/002.mp3"></audio><button class=spd>1x</button></div><details><summary>显示原文</summary><p>吾輩はここで始めて人間というものを見た。しかもあとで聞くとそれは書生という人間中で一番獰悪な種族であったそうだ。</p></details><div class=controls><button class=recbtn data-item="topic-2">🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="topic-2"> done</label></div><div class=result id="r-topic-2"></div></div><div class=item id="topic-3"><div class=audiorow><audio controls preload=none src="audio/01/003.mp3"></audio><button class=spd>1x</button></div><details><summary>显示原文</summary><p>この書生というのは時々我々を捕えて煮て食うという話である。</p></details><div class=controls><button class=recbtn data-item="topic-3">🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="topic-3"> done</label></div><div class=result id="r-topic-3"></div></div><div class=chhead><h2 id="ch2">第二章</h2></div><div class=item id="c2-topic-1"><details><summary>显示原文</summary><p>しかしその当時は何という考えもなかったから別段恐しいとも思わなかった。</p></details><div class=controls><label class=donebox><input class=donebox-input type=checkbox data-item="c2-topic-1"> done</label></div><div class=result id="r-c2-topic-1"></div></div><div class=item id="c2-topic-2"><details><summary>显示原文</summary><p>ただ彼の掌に載せられてスーと持ち上げられた時何だかフワフワした感じがあったばかりである。</p></details><div class=controls><label class=donebox><input class=donebox-input type=checkbox data-item="c2-topic-2"> done</label></div><div class=result id="r-c2-topic-2"></div></div><div class=item id="c2-topic-3"><details><summary>显示原文</summary><p>掌の上で少し落ち着いて見ると、いわゆる人間の顔というものが見えた。顔のなかがまず妙である。いやに毛の多いところばかりだと思った。</p></details><div class=controls><label class=donebox><input class=donebox-input type=checkbox data-item="c2-topic-3"> done</label></div><div class=result id="r-c2-topic-3"></div></div><script>window.__MATERIAL="ja/book-shadowing/book-d01add4d";</script><script>
+const M = window.__MATERIAL;
+let mediaRecorder = null, chunks = [], curBtn = null;
+function escHtml(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+async function toggleRecord(btn){
+  if(mediaRecorder && mediaRecorder.state==='recording'){ mediaRecorder.stop(); return; }
+  const item = btn.dataset.item;
+  try{
+    const stream = await navigator.mediaDevices.getUserMedia({audio:true});
+    chunks = [];
+    mediaRecorder = new MediaRecorder(stream);
+    curBtn = btn;
+    mediaRecorder.ondataavailable = e => chunks.push(e.data);
+    mediaRecorder.onstop = async () => {
+      stream.getTracks().forEach(t=>t.stop());
+      btn.classList.remove('recording'); btn.textContent='🎙 Record';
+      const blob = new Blob(chunks, {type: mediaRecorder.mimeType || 'audio/mp4'});
+      const fd = new FormData();
+      fd.append('material', M); fd.append('item', item);
+      fd.append('file', blob, 'answer.m4a');
+      const r = document.getElementById('r-'+item);
+      r.style.display='block'; r.textContent='Scoring...';
+      try{
+        const resp = await fetch('/api/answer', {method:'POST', body:fd});
+        const j = await resp.json();
+        if(j.error){ r.textContent = 'Error: '+j.error; }
+        else{
+          let h = '<b>Score: '+j.score+'</b>/100<br>Heard: '+escHtml(j.transcript||'');
+          if(j.missed && j.missed.length) h += '<br>Missed: '+escHtml(j.missed.join(', '));
+          if(j.extra && j.extra.length) h += '<br>Extra: '+escHtml(j.extra.join(', '));
+          if(j.feedback) h += '<br>'+escHtml(j.feedback);
+          r.innerHTML = h;
+          markDone(item, true);
+        }
+      }catch(e){ r.textContent = 'Upload failed: '+e; }
+    };
+    mediaRecorder.start();
+    btn.classList.add('recording'); btn.textContent='⏹ Stop';
+  }catch(e){ alert('Microphone unavailable: '+e.message+' (mic needs HTTPS — open the https:// address)'); }
+}
+async function markDone(item, done){
+  document.querySelectorAll('.donebox input[data-item="'+item+'"]').forEach(b=>b.checked=done);
+  document.getElementById(item)?.classList.toggle('done', done);
+  try{ await fetch('/api/progress', {method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({material:M, item, done})}); }catch(e){}
+}
+async function loadProgress(){
+  try{
+    const j = await (await fetch('/api/progress?material='+encodeURIComponent(M))).json();
+    (j.done||[]).forEach(id=>{
+      document.querySelectorAll('.donebox input[data-item="'+id+'"]').forEach(b=>b.checked=true);
+      document.getElementById(id)?.classList.add('done');
+    });
+    const next = [...document.querySelectorAll('.item')].find(el=>!el.classList.contains('done'));
+    const c = document.getElementById('continue');
+    if(next && c){ c.href = '#'+next.id; c.style.display='inline-block'; }
+  }catch(e){}
+}
+document.addEventListener('click', e=>{ if(e.target.classList && e.target.classList.contains('recbtn')) toggleRecord(e.target); });
+document.addEventListener('change', e=>{ if(e.target.classList && e.target.classList.contains('donebox-input')) markDone(e.target.dataset.item, e.target.checked); });
+loadProgress();
+</script><script>
+let pq = [], pi = 0, pBtn = null, pAudio = null;
+function playChapter(btn, ids){
+  if(pBtn === btn && pAudio){
+    pAudio.pause(); pAudio = null; btn.textContent = '▶ 连续播放本章'; pBtn = null;
+    document.querySelectorAll('.item.playing').forEach(e=>e.classList.remove('playing'));
+    return;
+  }
+  if(pAudio){ pAudio.pause(); document.querySelectorAll('.item.playing').forEach(e=>e.classList.remove('playing')); if(pBtn) pBtn.textContent = '▶ 连续播放本章'; }
+  pq = ids; pi = 0; pBtn = btn; btn.textContent = '⏹ 停止播放';
+  playNext();
+}
+function playNext(){
+  if(pi >= pq.length){ if(pBtn) pBtn.textContent = '▶ 连续播放本章'; pBtn = null; pAudio = null;
+    document.querySelectorAll('.item.playing').forEach(e=>e.classList.remove('playing')); return; }
+  const el = document.getElementById(pq[pi]);
+  document.querySelectorAll('.item.playing').forEach(e=>e.classList.remove('playing'));
+  el.classList.add('playing');
+  el.scrollIntoView({block:'center', behavior:'smooth'});
+  const a = el.querySelector('audio');
+  if(!a){ pi++; playNext(); return; }
+  pAudio = a;
+  a.onended = () => { pi++; playNext(); };
+  a.currentTime = 0;
+  a.play().catch(() => { pi++; playNext(); });
+}
+</script><script>
+const RATES=[1,0.75,0.5,1.25];
+function setAllRate(r){
+  document.querySelectorAll('audio').forEach(a=>a.playbackRate=r);
+  document.querySelectorAll('.speedbar button').forEach(b=>b.classList.toggle('on',parseFloat(b.dataset.s)===r));
+  document.querySelectorAll('.spd').forEach(b=>b.textContent=r+'x');
+  localStorage.setItem('nd_rate',String(r));
+}
+document.querySelectorAll('.speedbar button').forEach(b=>b.onclick=()=>setAllRate(parseFloat(b.dataset.s)));
+document.querySelectorAll('.spd').forEach(b=>{
+  b.onclick=()=>{
+    const a=b.parentElement.querySelector('audio'); if(!a) return;
+    const i=(RATES.indexOf(a.playbackRate)+1)%RATES.length;
+    a.playbackRate=RATES[i]; b.textContent=RATES[i]+'x';
+  };
+});
+const savedRate=parseFloat(localStorage.getItem('nd_rate')||'1');
+if(savedRate!==1) setAllRate(savedRate);
+</script></body></html>

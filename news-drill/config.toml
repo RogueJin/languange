@@ -1,0 +1,15 @@
+omlx_base_url = "http://127.0.0.1:4000/v1"
+omlx_api_key = "jinn"
+omlx_model = "Qwen3.6-35B-A3B-oQ4e-mtp"
+asr_model = "whisper-large-v3-turbo-asr-fp16"
+sessdata = ""
+output_dir = "data"
+practice_dir = "../learning_guide/english/news-practice"
+
+tts_model = "Qwen3-TTS-12Hz-1.7B-CustomVoice-bf16"
+tts_voice = "aiden"
+
+[users]
+jinn = "Jin"
+tts_instruct = "Read like a calm BBC news anchor, neutral and professional, not dramatic."
+rp_origins = ["https://jins-mac-studio.local", "https://jins-mac-studio.tail35b462.ts.net"]

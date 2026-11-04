@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Voice Drill</title><style>:root{--bg:#fff;--fg:#222;--muted:#888;--accent:#07c;--card:#f6f6f6;--border:#e6e6e6;--green:#3d9b4f}@media (prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e8e8;--muted:#93a0ad;--accent:#5aa9ff;--card:#1e222b;--border:#2b313c;--green:#5cc46e}}*{box-sizing:border-box}body{font-family:-apple-system,system-ui;max-width:640px;margin:0 auto;padding:16px;line-height:1.65;background:var(--bg);color:var(--fg)}h1{font-size:1.25rem}h2{font-size:1.05rem;margin-top:2em}h3{font-size:.95rem;color:var(--accent);margin-bottom:.3em}.meta{color:var(--muted);font-size:.85rem}a{color:var(--accent)}audio{width:100%;margin:.4em 0}blockquote{border-left:3px solid var(--accent);margin:.5em 0;padding-left:.8em;color:var(--muted)}details{background:var(--card);border-radius:8px;padding:.6em .8em;margin:.5em 0}summary{font-weight:600;color:var(--accent)}ol,ul{padding-left:1.4em}li{margin:.3em 0}.ts{color:var(--muted);font-size:.8rem}label{display:block;margin:.25em 0}audio{height:38px}.audiorow{display:flex;align-items:center;gap:6px}.audiorow audio{flex:1;min-width:0;margin:.2em 0}.spd{flex:none;background:var(--card);border:1px solid var(--border);color:var(--fg);border-radius:6px;padding:.3em .45em;font-size:.78rem;min-width:3.2em}.speedbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:.5em 0;font-size:.85rem;color:var(--muted)}.speedbar button{background:var(--card);border:1px solid var(--border);color:var(--fg);border-radius:6px;padding:.25em .6em}.speedbar button.on{background:var(--accent);color:#fff;border-color:var(--accent)}.chhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}.chhead h2{margin-bottom:.2em}.item{border-top:1px solid var(--border);padding:.45em 0}.item.done{border-left:3px solid var(--green);padding-left:.6em}.qtitle{margin:.2em 0}.item.done .qtitle{color:var(--green)}.item.done .qtitle::before{content:"✅ "}.item.done .qtitle{cursor:pointer}.item.done .qtitle::after{content:"▾";float:right;color:var(--muted);font-weight:400;font-size:.85em}.item.done:not(.open) .qtitle::after{content:"▸"}.item.done:not(.open)>*:not(.qtitle){display:none!important}.controls{display:flex;align-items:center;gap:.8em;margin-top:.3em;flex-wrap:wrap}.recbtn{font-size:.95rem;padding:.35em .9em;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}.recbtn.recording{background:#d33;border-color:#d33}.donebox{font-size:.75rem;color:var(--muted);opacity:.6}.result{margin-top:.4em;font-size:.9rem;background:var(--card);border-radius:8px;padding:.5em .7em;display:none}.result audio{height:30px;vertical-align:middle;max-width:60%}.align{margin:.4em 0;line-height:1.8}.align .sub{color:#e6a23c;border-bottom:2px wavy #e6a23c;cursor:help}.align .miss{color:#d33;text-decoration:line-through}.align .extra{color:var(--muted)}.note{color:#e6a23c;margin:.3em 0}.fb{margin-top:.4em;border-top:1px dashed var(--border);padding-top:.4em;white-space:pre-wrap}button.ghost{display:inline-block;background:none;border:1px solid var(--border);color:var(--fg);border-radius:8px;padding:.35em .7em;cursor:pointer;text-decoration:none}.item.playing{outline:2px solid var(--accent);border-radius:8px}ruby{cursor:pointer}ruby rt{visibility:hidden;font-size:.55em;color:var(--accent);font-weight:400;user-select:none}body.furi-on ruby rt, ruby.show rt{visibility:visible}.tabs{display:flex;gap:6px;overflow-x:auto;position:sticky;top:0;background:var(--bg);padding:.5em 0;z-index:5;scrollbar-width:none}.tab{flex:none;padding:.3em .7em;border-radius:14px;border:1px solid var(--border);background:var(--card);color:var(--fg);font-size:.85rem;cursor:pointer}.tab.on{background:var(--accent);color:#fff;border-color:var(--accent)}.item.more{display:none}.item.more.show{display:block}.morebtn{width:100%;margin:.6em 0;padding:.5em;background:var(--card);border:1px dashed var(--border);color:var(--muted);border-radius:8px;cursor:pointer}.attempts{display:inline-flex;gap:4px}.attempts span{border:1px solid var(--border);border-radius:6px;padding:.05em .45em;font-size:.75rem;color:var(--muted);min-width:1.6em;text-align:center}.attempts span.hit{border-color:var(--green);color:var(--green);font-weight:600}.dict{line-height:2.1;margin:.3em 0}.dict input{border:1px solid var(--border);background:var(--bg);color:var(--fg);border-radius:6px;padding:.15em .35em;font-size:.9rem;width:7.5em;text-align:center}.dict input.ok{border-color:var(--green);color:var(--green)}.dict input.bad{border-color:#d33;color:#d33}.dictmsg{font-size:.85rem;margin-left:.5em}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:.4em 0}.chips span{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.15em .6em;font-size:.82rem}.vtab{width:100%;border-collapse:collapse;font-size:.88rem;margin:.3em 0}.vtab td,.vtab th{border-bottom:1px solid var(--border);padding:.3em .4em;text-align:left;vertical-align:top}.vtab .zh{color:var(--muted)}.ordbtn{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--border);color:var(--fg);border-radius:8px;padding:.5em .7em;margin:.3em 0;cursor:pointer;font-size:.9rem}.ordbtn.sel{opacity:.4}.ordmsg{font-size:.85rem;color:var(--muted)}.saybtn{background:none;border:none;cursor:pointer;font-size:.85rem;padding:0 .15em;vertical-align:middle}.chips .say{cursor:pointer}.chips .say:hover{border-color:var(--accent)}.step{font-size:.85rem;color:var(--accent);margin:.9em 0 .2em;font-weight:600}#topnav{position:sticky;top:0;background:var(--bg);z-index:6;display:flex;gap:6px;overflow-x:auto;padding:.4em 0;scrollbar-width:none}#topnav a{flex:none;font-size:.8rem;padding:.25em .65em;border-radius:12px;background:var(--card);border:1px solid var(--border);color:var(--fg);text-decoration:none}#topnav a.cur{background:var(--accent);color:#fff;border-color:var(--accent)}#sidenav{display:none}@media (min-width:1250px){#topnav{display:none}#sidenav{display:block;position:fixed;right:14px;top:56px;width:222px;max-height:85vh;overflow:auto;font-size:.85rem;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.5em;z-index:6}#sidenav a.navlink{display:block;color:var(--fg);text-decoration:none;padding:.3em .4em;border-radius:6px;font-weight:600}#sidenav a.navlink.cur{background:var(--card);color:var(--accent)}#sidenav .navp{color:var(--muted);font-size:.72rem;float:right;font-weight:400}#sidenav .navsub{display:flex;flex-wrap:wrap;gap:4px;padding:0 .4em .3em}#sidenav .navsub a{font-size:.72rem;color:var(--muted);text-decoration:none;padding:.05em .35em;border:1px solid var(--border);border-radius:8px}#sidenav .navsub a:hover{color:var(--accent);border-color:var(--accent)}}.target{background:var(--card);border-radius:10px;padding:.7em .9em;margin:.6em 0}@media (min-width:768px){body{max-width:880px;font-size:1.05rem}h1{font-size:1.5rem}}@media (min-width:1250px){body{max-width:720px}}#start{font-size:1.4rem;padding:.8em 2em;border-radius:14px;border:none;background:var(--accent);color:#fff;width:100%;margin:1em 0}#start:disabled{opacity:.5}#status{font-size:1.1rem;margin:1em 0;min-height:1.6em}#log div{background:var(--card);border-radius:8px;padding:.6em .8em;margin:.4em 0;font-size:.9rem}.pulse{animation:p 1.2s infinite}@keyframes p{50%{opacity:.4}}</style></head><body><h1>🎧 Voice Drill</h1><p class=meta>【Nov.4】Business Today | BBC 今日财经新闻 · <a href="/">← 首页</a></p><button id=start>▶ 开始做题</button><div id=status>戴上耳机，点开始后就不用看手机了</div><div id=log></div><script>window.__MATERIAL="news-practice/2026-11-04-BV1GAxU6dEKj";</script><script>
+const M = window.__MATERIAL;
+const startBtn = document.getElementById('start');
+const statusEl = document.getElementById('status');
+const logEl = document.getElementById('log');
+let stream = null, running = false, stopRec = false, player = null;
+
+function status(t, pulse){ statusEl.textContent = t; statusEl.className = pulse ? 'pulse' : ''; }
+function escHtml(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+function log(html){ const d=document.createElement('div'); d.innerHTML=html; logEl.prepend(d); }
+
+// iOS Safari only lets a media element play sound after it has been "engaged"
+// by a user gesture — so one shared <audio> is unlocked inside the button tap
+// and reused for every prompt/clip. New Audio() per play gets blocked.
+function unlockPlayer(){
+  player = new Audio();
+  player.src = '/api/tts?text=' + encodeURIComponent('Starting.') + '&cb=' + Date.now();
+  player.play().catch(()=>{});
+}
+
+function playUrl(url, rate){
+  return new Promise(res=>{
+    if(!player) player = new Audio();
+    player.pause();
+    player.onended = res; player.onerror = res;
+    player.src = url;
+    player.playbackRate = rate || 1;
+    player.load();
+    player.play().catch(e => {
+      log('⚠️ 播放被拦截（' + escHtml(e.message || '') + '），点一下屏幕再继续');
+      res();
+    });
+  });
+}
+
+const CB = '&cb=' + Date.now();  // bypass stale browser-cached TTS audio
+async function speak(text){
+  await playUrl('/api/tts?text=' + encodeURIComponent(text) + CB, 1);
+}
+
+function tone(freq, dur, vol){
+  try{
+    const ctx = new (window.AudioContext || window.webkitAudioContext)();
+    const o = ctx.createOscillator(), g = ctx.createGain();
+    o.connect(g); g.connect(ctx.destination);
+    o.frequency.value = freq; g.gain.value = vol;
+    g.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + dur);
+    o.start(); o.stop(ctx.currentTime + dur);
+    o.onended = () => ctx.close().catch(()=>{});
+  }catch(e){}
+}
+function ding(){ tone(880, 0.4, 0.3); }   // recording starts
+function beep(){ tone(392, 0.28, 0.35); } // recording ended ("嘟")
+
+function savedRate(){ return parseFloat(localStorage.getItem('nd_rate') || '1'); }
+
+// Records until `silenceMs` of quiet after speech, `armMs` with no speech at
+// all (0 = wait forever), or `maxMs` total. Beeps when recording ends.
+// Returns {blob, spoke}.
+async function recordAnswer(opts){
+  opts = opts || {};
+  const maxMs = opts.maxMs || 120000;
+  const silenceMs = opts.silenceMs || 4000;
+  const armMs = opts.armMs || 0;
+  const chunks = [];
+  const rec = new MediaRecorder(stream);
+  rec.ondataavailable = e => chunks.push(e.data);
+  const stopped = new Promise(res => rec.onstop = () => res(new Blob(chunks, {type: rec.mimeType || 'audio/mp4'})));
+  rec.start(250);
+  ding();
+  const ctx = new (window.AudioContext || window.webkitAudioContext)();
+  const src = ctx.createMediaStreamSource(stream);
+  const an = ctx.createAnalyser(); an.fftSize = 2048; src.connect(an);
+  const buf = new Float32Array(an.fftSize);
+  let speechSeen = false, silenceStart = 0; const t0 = Date.now();
+  stopRec = false;
+  startBtn.textContent = '⏹ 说完了点这里';
+  await new Promise(done => {
+    const iv = setInterval(() => {
+      if(!running || stopRec){ clearInterval(iv); done(); return; }
+      an.getFloatTimeDomainData(buf);
+      let rms = 0; for(const v of buf) rms += v*v; rms = Math.sqrt(rms/buf.length);
+      const now = Date.now();
+      if(rms > 0.02){ speechSeen = true; silenceStart = 0; }
+      else if(speechSeen){
+        if(!silenceStart) silenceStart = now;
+        if(now - silenceStart > silenceMs){ clearInterval(iv); done(); }
+      }else if(armMs && now - t0 > armMs){ clearInterval(iv); done(); }
+      if(now - t0 > maxMs){ clearInterval(iv); done(); }
+    }, 200);
+  });
+  if(rec.state === 'recording') rec.stop();
+  beep();
+  await ctx.close().catch(()=>{});
+  startBtn.textContent = '⏹ 停止本轮';
+  const blob = await stopped;
+  return {blob, spoke: speechSeen};
+}
+
+// Transcribe a short voice answer (retry confirmation) — nothing is saved.
+async function listenText(blob){
+  try{
+    const fd = new FormData();
+    fd.append('file', blob, 'a.m4a');
+    const r = await (await fetch('/api/listen', {method:'POST', body: fd})).json();
+    return (r.text || '').toLowerCase();
+  }catch(e){ return ''; }
+}
+
+const NO_RE = /\b(no|nope|nah|skip|next|continue|move on|pass)\b|不|不要|别|继续|下一个|跳过/;
+
+// Ask "try again?" and listen briefly. Default: silence → move on; any
+// answer that isn't a clear "no" → redo (per drill design).
+async function askRetry(){
+  await speak('Do you want to try this one again? Say yes to retry, or stay silent to move on.');
+  status('🎙 说 yes 重做本题；3 秒不说话自动进入下一题', true);
+  const ans = await recordAnswer({maxMs: 8000, silenceMs: 1200, armMs: 3000});
+  if(!running) return false;
+  if(!ans.spoke) return false;
+  status('识别中...');
+  const text = await listenText(ans.blob);
+  log('🗣 重做确认: "' + escHtml(text || '(没听清)') + '"');
+  if(!text.trim()) return false;      // said something but ASR got nothing → move on
+  return !NO_RE.test(text);
+}
+
+async function run(){
+  running = true; startBtn.textContent = '⏹ 停止本轮';
+  try{
+    stream = await navigator.mediaDevices.getUserMedia({audio: true});
+  }catch(e){
+    status('无法使用麦克风（需要 HTTPS 打开）', false); running = false; startBtn.textContent = '▶ 开始做题'; return;
+  }
+  status('加载题目...');
+  let title = '', items = [];
+  try{
+    const j = await (await fetch('/api/drill/items?material='+encodeURIComponent(M))).json();
+    items = j.items || []; title = j.title || 'this';
+  }catch(e){}
+  if(!items.length){ status('没有题目', false); running = false; startBtn.textContent = '▶ 开始做题'; return; }
+  const topics = [...new Set(items.map(i=>i.topic))].length;
+  await speak('Here is the ' + title + ' practice. ' + topics + ' topics, ' + items.length + ' exercises. Let us start.');
+  let n = 0, curTopic = 0, scores = [];
+  for(const it of items){
+    if(!running) break;
+    n++;
+    if(it.topic !== curTopic){
+      curTopic = it.topic;
+      await speak('Topic ' + curTopic + ': ' + it.topic_title + '. First, listen to the audio.');
+      status('(' + n + '/' + items.length + ') ▶ 播放话题音频...', true);
+      if(it.clip) await playUrl('/' + M + '/' + it.clip, savedRate());
+    }
+    status('(' + n + '/' + items.length + ') ' + it.exercise, false);
+    let attempts = 0;
+    while(running){
+      attempts++;
+      await speak(it.tts_text);
+      // Original audio for this item (sentence/chunk) — shadowing needs it.
+      if(it.audio && running) await playUrl('/' + M + '/' + it.audio, savedRate());
+      status('(' + n + '/' + items.length + ') 🎙 录音中...（4 秒没说话自动结束）', true);
+      const ans = await recordAnswer({});
+      if(!running) break;
+      if(!ans.spoke){ log('<b>'+escHtml(it.id)+'</b> 没听到声音，跳过'); break; }
+      status('评分中...');
+      const fd = new FormData();
+      fd.append('material', M); fd.append('item', it.id); fd.append('file', ans.blob, 'a.m4a');
+      try{
+        const r = await (await fetch('/api/answer', {method:'POST', body: fd})).json();
+        if(r.error){ log('<b>'+escHtml(it.id)+'</b> 错误: '+escHtml(r.error)); break; }
+        scores.push(r.score);
+        let h = '<b>'+escHtml(it.id)+'</b> · <b>'+r.score+'</b>/100';
+        if(attempts > 1) h += ' · 第' + attempts + '次尝试';
+        if(r.missed && r.missed.length) h += '<br>Missed: '+escHtml(r.missed.join(', '));
+        if(r.keywords_missing && r.keywords_missing.length) h += '<br>Missing keywords: '+escHtml(r.keywords_missing.join(', '));
+        if(r.feedback) h += '<br>'+escHtml(r.feedback);
+        log(h);
+        let fb = 'Score ' + r.score + '.';
+        if(r.missed && r.missed.length) fb += ' You missed: ' + r.missed.slice(0,5).join(', ') + '.';
+        if(r.keywords_missing && r.keywords_missing.length) fb += ' You missed these keywords: ' + r.keywords_missing.join(', ') + '.';
+        if(r.near_misses && r.near_misses.length) fb += ' Careful, close but not correct: ' + r.near_misses.slice(0,3).join(', ') + '.';
+        if(r.feedback) fb += ' ' + r.feedback;
+        await speak(fb);
+        if(!running) break;
+        if(attempts >= 5){ await speak('Let us move on.'); break; }
+        status('(' + n + '/' + items.length + ') ' + it.exercise, false);
+        if(!(await askRetry())) break;
+        await speak('OK, once more.');
+      }catch(e){ log('<b>'+escHtml(it.id)+'</b> 上传失败'); break; }
+    }
+  }
+  if(running){
+    const avg = scores.length ? Math.round(scores.reduce((a,b)=>a+b,0)/scores.length) : 0;
+    await speak('All done. Average score ' + avg + '. Great job!');
+    status('完成！平均分 ' + avg);
+  }
+  stop();
+}
+
+function stop(){
+  running = false; stopRec = true;
+  if(player){ player.pause(); }
+  if(stream) stream.getTracks().forEach(t=>t.stop());
+  startBtn.textContent = '▶ 开始做题';
+  if(!statusEl.textContent.startsWith('完成')) status('结束。点按钮再来一轮。');
+}
+startBtn.onclick = () => {
+  if(!running){
+    unlockPlayer();   // must happen inside the tap gesture (iOS audio policy)
+    ding();
+    run();
+  }
+  else { stopRec = true; if(startBtn.textContent === '⏹ 停止本轮'){ stop(); } }
+};
+</script></body></html>

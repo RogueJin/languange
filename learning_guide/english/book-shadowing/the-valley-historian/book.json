@@ -1,0 +1,49 @@
+{
+  "title": "The Valley Historian",
+  "slug": "the-valley-historian",
+  "lang": "en",
+  "chapters": [
+    {
+      "title": "Chapter One: The Old House",
+      "chunks": [
+        {
+          "id": "chapteronetheoldhouse-1",
+          "text": "The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy.",
+          "audio": "audio/01/001.mp3"
+        },
+        {
+          "id": "chapteronetheoldhouse-2",
+          "text": "Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman.",
+          "audio": "audio/01/002.mp3"
+        },
+        {
+          "id": "chapteronetheoldhouse-3",
+          "text": "It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. \"Are you Dr. Warren? \" she asked.",
+          "audio": "audio/01/003.mp3"
+        },
+        {
+          "id": "chapteronetheoldhouse-4",
+          "text": "\"I am writing a history of the valley, and everyone tells me I must speak with you. \" He studied her for a moment, then opened the door wider. \"Come in,\" he said. \"History is best discussed over tea. \"",
+          "audio": "audio/01/004.mp3"
+        }
+      ]
+    },
+    {
+      "title": "Chapter Two: The Interview",
+      "chunks": [
+        {
+          "id": "chaptertwotheinterview-1",
+          "text": "They sat in the study, surrounded by shelves of faded maps and journals. The stranger opened her notebook and began with simple questions. When was the mill built? Who owned the northern fields before the war?"
+        },
+        {
+          "id": "chaptertwotheinterview-2",
+          "text": "Dr. Warren answered slowly, precisely, and occasionally corrected her dates with a gentle smile. As the fire burned low, she asked her final question. \"What is the most important thing you have learned in this valley?"
+        },
+        {
+          "id": "chaptertwotheinterview-3",
+          "text": "\" The old man was quiet for a long time. \"That people leave,\" he said at last, \"but the land remembers them. Every wall, every path, every tree was put here by someone who hoped to stay. \""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "items": [
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "vocab",
+      "id": "ch1-vocab-0",
+      "keywords": [
+        "wild"
+      ],
+      "prompt": "Use the word \"wild\" in a sentence about this chapter's story.",
+      "ref_duration": 0.0,
+      "reference": "The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy. Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman. It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. \"Are you Dr. Warren? \" she asked. \"I am writing a history of the valley, and everyone tells me I must speak with you. \" He studied her for a moment, then opened the door wider. \"Come in,\" he said. \"History is best discussed over tea. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 1,
+      "topic_title": "Chapter One: The Old House",
+      "tts_text": "Use the word wild in a sentence about the story."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "vocab",
+      "id": "ch1-vocab-1",
+      "keywords": [
+        "ritual"
+      ],
+      "prompt": "Use the word \"ritual\" in a sentence about this chapter's story.",
+      "ref_duration": 0.0,
+      "reference": "The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy. Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman. It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. \"Are you Dr. Warren? \" she asked. \"I am writing a history of the valley, and everyone tells me I must speak with you. \" He studied her for a moment, then opened the door wider. \"Come in,\" he said. \"History is best discussed over tea. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 1,
+      "topic_title": "Chapter One: The Old House",
+      "tts_text": "Use the word ritual in a sentence about the story."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "vocab",
+      "id": "ch1-vocab-2",
+      "keywords": [
+        "shape"
+      ],
+      "prompt": "Use the word \"shape\" in a sentence about this chapter's story.",
+      "ref_duration": 0.0,
+      "reference": "The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy. Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman. It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. \"Are you Dr. Warren? \" she asked. \"I am writing a history of the valley, and everyone tells me I must speak with you. \" He studied her for a moment, then opened the door wider. \"Come in,\" he said. \"History is best discussed over tea. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 1,
+      "topic_title": "Chapter One: The Old House",
+      "tts_text": "Use the word shape in a sentence about the story."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "vocab",
+      "id": "ch1-vocab-3",
+      "keywords": [
+        "studied"
+      ],
+      "prompt": "Use the word \"studied\" in a sentence about this chapter's story.",
+      "ref_duration": 0.0,
+      "reference": "The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy. Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman. It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. \"Are you Dr. Warren? \" she asked. \"I am writing a history of the valley, and everyone tells me I must speak with you. \" He studied her for a moment, then opened the door wider. \"Come in,\" he said. \"History is best discussed over tea. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 1,
+      "topic_title": "Chapter One: The Old House",
+      "tts_text": "Use the word studied in a sentence about the story."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "grammar",
+      "id": "ch1-grammar-0",
+      "keywords": [
+        "its windows dark and its garden wild with ivy"
+      ],
+      "prompt": "Make a sentence using the pattern \"Participle Clause (Present)\".",
+      "ref_duration": 0.0,
+      "reference": "The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy. Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman. It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. \"Are you Dr. Warren? \" she asked. \"I am writing a history of the valley, and everyone tells me I must speak with you. \" He studied her for a moment, then opened the door wider. \"Come in,\" he said. \"History is best discussed over tea. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 1,
+      "topic_title": "Chapter One: The Old House",
+      "tts_text": "Make a sentence using this pattern: Participle Clause (Present)."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "grammar",
+      "id": "ch1-grammar-1",
+      "keywords": [
+        "was written",
+        "tells me"
+      ],
+      "prompt": "Make a sentence using the pattern \"Passive Voice (Be + Past Participle)\".",
+      "ref_duration": 0.0,
+      "reference": "The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy. Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman. It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. \"Are you Dr. Warren? \" she asked. \"I am writing a history of the valley, and everyone tells me I must speak with you. \" He studied her for a moment, then opened the door wider. \"Come in,\" he said. \"History is best discussed over tea. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 1,
+      "topic_title": "Chapter One: The Old House",
+      "tts_text": "Make a sentence using this pattern: Passive Voice (Be + Past Participle)."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "grammar",
+      "id": "ch1-grammar-2",
+      "keywords": [
+        "best discussed"
+      ],
+      "prompt": "Make a sentence using the pattern \"Superlative with 'best'\".",
+      "ref_duration": 0.0,
+      "reference": "The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy. Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman. It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. \"Are you Dr. Warren? \" she asked. \"I am writing a history of the valley, and everyone tells me I must speak with you. \" He studied her for a moment, then opened the door wider. \"Come in,\" he said. \"History is best discussed over tea. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 1,
+      "topic_title": "Chapter One: The Old House",
+      "tts_text": "Make a sentence using this pattern: Superlative with 'best'."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "retell",
+      "id": "ch1-retell",
+      "keywords": [
+        "old house",
+        "Dr. Warren",
+        "stranger",
+        "history",
+        "valley",
+        "tea"
+      ],
+      "prompt": "Dr. Warren, a long-time resident known for his knowledge of the valley, is visited by a young historian seeking his insights. After a brief assessment of the stranger, he welcomes her inside to discuss history over tea.",
+      "ref_duration": 0.0,
+      "reference": "The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy. Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman. It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. \"Are you Dr. Warren? \" she asked. \"I am writing a history of the valley, and everyone tells me I must speak with you. \" He studied her for a moment, then opened the door wider. \"Come in,\" he said. \"History is best discussed over tea. \"",
+      "rounds": 0,
+      "targets": [
+        "old house",
+        "Dr. Warren",
+        "stranger",
+        "history",
+        "valley",
+        "tea"
+      ],
+      "topic": 1,
+      "topic_title": "Chapter One: The Old House",
+      "tts_text": "Now retell this chapter's story in your own words."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "vocab",
+      "id": "ch2-vocab-0",
+      "keywords": [
+        "precisely"
+      ],
+      "prompt": "Use the word \"precisely\" in a sentence about this chapter's story.",
+      "ref_duration": 0.0,
+      "reference": "They sat in the study, surrounded by shelves of faded maps and journals. The stranger opened her notebook and began with simple questions. When was the mill built? Who owned the northern fields before the war? Dr. Warren answered slowly, precisely, and occasionally corrected her dates with a gentle smile. As the fire burned low, she asked her final question. \"What is the most important thing you have learned in this valley? \" The old man was quiet for a long time. \"That people leave,\" he said at last, \"but the land remembers them. Every wall, every path, every tree was put here by someone who hoped to stay. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 2,
+      "topic_title": "Chapter Two: The Interview",
+      "tts_text": "Use the word precisely in a sentence about the story."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "vocab",
+      "id": "ch2-vocab-1",
+      "keywords": [
+        "faded"
+      ],
+      "prompt": "Use the word \"faded\" in a sentence about this chapter's story.",
+      "ref_duration": 0.0,
+      "reference": "They sat in the study, surrounded by shelves of faded maps and journals. The stranger opened her notebook and began with simple questions. When was the mill built? Who owned the northern fields before the war? Dr. Warren answered slowly, precisely, and occasionally corrected her dates with a gentle smile. As the fire burned low, she asked her final question. \"What is the most important thing you have learned in this valley? \" The old man was quiet for a long time. \"That people leave,\" he said at last, \"but the land remembers them. Every wall, every path, every tree was put here by someone who hoped to stay. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 2,
+      "topic_title": "Chapter Two: The Interview",
+      "tts_text": "Use the word faded in a sentence about the story."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "vocab",
+      "id": "ch2-vocab-2",
+      "keywords": [
+        "surrounded by"
+      ],
+      "prompt": "Use the word \"surrounded by\" in a sentence about this chapter's story.",
+      "ref_duration": 0.0,
+      "reference": "They sat in the study, surrounded by shelves of faded maps and journals. The stranger opened her notebook and began with simple questions. When was the mill built? Who owned the northern fields before the war? Dr. Warren answered slowly, precisely, and occasionally corrected her dates with a gentle smile. As the fire burned low, she asked her final question. \"What is the most important thing you have learned in this valley? \" The old man was quiet for a long time. \"That people leave,\" he said at last, \"but the land remembers them. Every wall, every path, every tree was put here by someone who hoped to stay. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 2,
+      "topic_title": "Chapter Two: The Interview",
+      "tts_text": "Use the word surrounded by in a sentence about the story."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "vocab",
+      "id": "ch2-vocab-3",
+      "keywords": [
+        "hoped to stay"
+      ],
+      "prompt": "Use the word \"hoped to stay\" in a sentence about this chapter's story.",
+      "ref_duration": 0.0,
+      "reference": "They sat in the study, surrounded by shelves of faded maps and journals. The stranger opened her notebook and began with simple questions. When was the mill built? Who owned the northern fields before the war? Dr. Warren answered slowly, precisely, and occasionally corrected her dates with a gentle smile. As the fire burned low, she asked her final question. \"What is the most important thing you have learned in this valley? \" The old man was quiet for a long time. \"That people leave,\" he said at last, \"but the land remembers them. Every wall, every path, every tree was put here by someone who hoped to stay. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 2,
+      "topic_title": "Chapter Two: The Interview",
+      "tts_text": "Use the word hoped to stay in a sentence about the story."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "grammar",
+      "id": "ch2-grammar-0",
+      "keywords": [
+        "began with",
+        "surrounded by"
+      ],
+      "prompt": "Make a sentence using the pattern \"Participle Clause (Present)\".",
+      "ref_duration": 0.0,
+      "reference": "They sat in the study, surrounded by shelves of faded maps and journals. The stranger opened her notebook and began with simple questions. When was the mill built? Who owned the northern fields before the war? Dr. Warren answered slowly, precisely, and occasionally corrected her dates with a gentle smile. As the fire burned low, she asked her final question. \"What is the most important thing you have learned in this valley? \" The old man was quiet for a long time. \"That people leave,\" he said at last, \"but the land remembers them. Every wall, every path, every tree was put here by someone who hoped to stay. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 2,
+      "topic_title": "Chapter Two: The Interview",
+      "tts_text": "Make a sentence using this pattern: Participle Clause (Present)."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "grammar",
+      "id": "ch2-grammar-1",
+      "keywords": [
+        "\"What is...?\" The old man was quiet",
+        "\"That people leave,\" he said"
+      ],
+      "prompt": "Make a sentence using the pattern \"Direct Speech with Reporting Clause\".",
+      "ref_duration": 0.0,
+      "reference": "They sat in the study, surrounded by shelves of faded maps and journals. The stranger opened her notebook and began with simple questions. When was the mill built? Who owned the northern fields before the war? Dr. Warren answered slowly, precisely, and occasionally corrected her dates with a gentle smile. As the fire burned low, she asked her final question. \"What is the most important thing you have learned in this valley? \" The old man was quiet for a long time. \"That people leave,\" he said at last, \"but the land remembers them. Every wall, every path, every tree was put here by someone who hoped to stay. \"",
+      "rounds": 0,
+      "targets": [],
+      "topic": 2,
+      "topic_title": "Chapter Two: The Interview",
+      "tts_text": "Make a sentence using this pattern: Direct Speech with Reporting Clause."
+    },
+    {
+      "attempts": 0,
+      "audio": "",
+      "clip": "",
+      "dictation": [],
+      "exercise": "retell",
+      "id": "ch2-retell",
+      "keywords": [
+        "study",
+        "interview",
+        "mill",
+        "valley",
+        "land",
+        "remembers"
+      ],
+      "prompt": "During an interview in a study filled with historical maps, the stranger asks Dr. Warren about the valley's past. After answering specific questions about the mill and fields, the old man reflects that while people may leave, the land retains the memory of those who once tried to settle there.",
+      "ref_duration": 0.0,
+      "reference": "They sat in the study, surrounded by shelves of faded maps and journals. The stranger opened her notebook and began with simple questions. When was the mill built? Who owned the northern fields before the war? Dr. Warren answered slowly, precisely, and occasionally corrected her dates with a gentle smile. As the fire burned low, she asked her final question. \"What is the most important thing you have learned in this valley? \" The old man was quiet for a long time. \"That people leave,\" he said at last, \"but the land remembers them. Every wall, every path, every tree was put here by someone who hoped to stay. \"",
+      "rounds": 0,
+      "targets": [
+        "study",
+        "interview",
+        "mill",
+        "valley",
+        "land",
+        "remembers"
+      ],
+      "topic": 2,
+      "topic_title": "Chapter Two: The Interview",
+      "tts_text": "Now retell this chapter's story in your own words."
+    }
+  ],
+  "material": "book-shadowing/the-valley-historian",
+  "title": "The Valley Historian"
+}

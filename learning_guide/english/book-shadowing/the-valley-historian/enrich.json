@@ -1,0 +1,123 @@
+[
+  {
+    "vocab": [
+      {
+        "word": "wild",
+        "pos": "adj",
+        "zh": "杂草丛生的，荒芜的",
+        "example": "The garden had been wild for years, with brambles choking the flower beds."
+      },
+      {
+        "word": "ritual",
+        "pos": "n",
+        "zh": "惯例，固定程序",
+        "example": "His morning coffee ritual was the only thing that kept him sane during the busy week."
+      },
+      {
+        "word": "shape",
+        "pos": "v",
+        "zh": "塑造，决定...的形态",
+        "example": "Her early experiences in the army shaped her disciplined approach to life."
+      },
+      {
+        "word": "studied",
+        "pos": "v",
+        "zh": "仔细打量，审视",
+        "example": "He studied the map carefully before deciding which route to take."
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "Participle Clause (Present)",
+        "zh": "使用现在分词短语作状语，表示伴随状态或原因，主语需与主句一致",
+        "example": "Walking down the street, she noticed a familiar face in the crowd.",
+        "forms": [
+          "its windows dark and its garden wild with ivy"
+        ]
+      },
+      {
+        "pattern": "Passive Voice (Be + Past Participle)",
+        "zh": "被动语态，强调动作的承受者而非执行者",
+        "example": "The new bridge was completed ahead of schedule.",
+        "forms": [
+          "was written",
+          "tells me"
+        ]
+      },
+      {
+        "pattern": "Superlative with 'best'",
+        "zh": "最高级用法，表示在特定范围内程度最高",
+        "example": "This is the best cake I have ever tasted.",
+        "forms": [
+          "best discussed"
+        ]
+      }
+    ],
+    "summary": "Dr. Warren, a long-time resident known for his knowledge of the valley, is visited by a young historian seeking his insights. After a brief assessment of the stranger, he welcomes her inside to discuss history over tea.",
+    "keywords": [
+      "old house",
+      "Dr. Warren",
+      "stranger",
+      "history",
+      "valley",
+      "tea"
+    ]
+  },
+  {
+    "vocab": [
+      {
+        "word": "precisely",
+        "pos": "adv",
+        "zh": "精确地，严谨地",
+        "example": "The architect precisely measured the dimensions before cutting the wood."
+      },
+      {
+        "word": "faded",
+        "pos": "adj",
+        "zh": "褪色的，逐渐减弱的",
+        "example": "The faded photograph revealed a glimpse of their childhood home."
+      },
+      {
+        "word": "surrounded by",
+        "pos": "phrase",
+        "zh": "被……包围",
+        "example": "The ancient castle was surrounded by a deep moat and dense forest."
+      },
+      {
+        "word": "hoped to stay",
+        "pos": "phrase",
+        "zh": "希望留下来（定居）",
+        "example": "Most pioneers hoped to stay in the new territory despite the harsh winter."
+      }
+    ],
+    "grammar": [
+      {
+        "pattern": "Participle Clause (Present)",
+        "zh": "使用现在分词短语作状语，表示伴随状态或主动关系",
+        "example": "Walking through the park, she noticed the vibrant colors of autumn leaves.",
+        "forms": [
+          "began with",
+          "surrounded by"
+        ]
+      },
+      {
+        "pattern": "Direct Speech with Reporting Clause",
+        "zh": "直接引语中插入报道分句，用于引出人物对话",
+        "example": "\"I will be there,\" he promised, closing the door behind him.",
+        "forms": [
+          "\"What is...?\" The old man was quiet",
+          "\"That people leave,\" he said"
+        ]
+      }
+    ],
+    "summary": "During an interview in a study filled with historical maps, the stranger asks Dr. Warren about the valley's past. After answering specific questions about the mill and fields, the old man reflects that while people may leave, the land retains the memory of those who once tried to settle there.",
+    "keywords": [
+      "study",
+      "interview",
+      "mill",
+      "valley",
+      "land",
+      "remembers"
+    ]
+  }
+]

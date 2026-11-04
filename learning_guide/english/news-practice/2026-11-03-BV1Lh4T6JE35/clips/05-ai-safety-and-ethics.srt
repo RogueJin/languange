@@ -1,0 +1,104 @@
+1
+00:00:00,000 --> 00:00:09,060
+you're with business today on bbc news now let's talk about ai safety in general meredith whittaker is
+
+2
+00:00:09,060 --> 00:00:15,800
+the boss of the signal foundation which runs the encrypted messaging app signal she's a former ai
+
+3
+00:00:15,800 --> 00:00:22,620
+researcher at google and is calling for ai development to be slowed down she spoke to our reporter mega mohan
+
+4
+00:00:22,620 --> 00:00:33,080
+the risk is very real but it's not the shiny ghost stories that the wild-eyed boys are telling us right now
+
+5
+00:00:33,680 --> 00:00:41,840
+ai doom is dominating the headlines but the president of signal the encrypted messaging app and one of the
+
+6
+00:00:41,840 --> 00:00:49,660
+most influential women in the space is telling us to slow down you would have to draw back on a lot of
+
+7
+00:00:49,660 --> 00:00:57,800
+this you would have to put measures in place that slow things down that leave room for judgment that
+
+8
+00:00:57,800 --> 00:01:03,320
+allow institutions and experts to say ai is not appropriate here we should be insisting on
+
+9
+00:01:03,320 --> 00:01:12,380
+robust engineering robust technical practices all of which slow down markets all of which might affect valuations
+
+10
+00:01:12,380 --> 00:01:19,820
+meredith whitaker leads signal a messaging app built around privacy as a core tenet
+
+11
+00:01:19,820 --> 00:01:24,260
+with an estimated 40 to 70 million users
+
+12
+00:01:24,260 --> 00:01:32,320
+when you and i are talking on signal only you and i can read that messages we live in a world where almost
+
+13
+00:01:32,320 --> 00:01:39,240
+everything we do our connections our communities our locations our preferences our communications
+
+14
+00:01:39,240 --> 00:01:46,660
+are surveilled and logged by a handful of companies that use them to sell ads that can give them to
+
+15
+00:01:46,660 --> 00:01:55,420
+governments that are picked up by data brokers sold to ideological fringe groups around 2017
+
+16
+00:01:55,420 --> 00:02:00,880
+whitaker gained public recognition as a co-organizer of the google walkout
+
+17
+00:02:00,880 --> 00:02:15,240
+which saw more than 20 000 employees and contractors take part a former ai researcher at google she had raised
+
+18
+00:02:15,240 --> 00:02:22,360
+concerns about the ethical risks of ai systems including their potential use in military applications
+
+19
+00:02:22,360 --> 00:02:30,340
+i was alarmed by this this is going to you know supercharge mistakes this is going to launder bad
+
+20
+00:02:30,340 --> 00:02:37,440
+intelligence and bad data this is going to paint a veneer of objectivity and intelligence on systems
+
+21
+00:02:37,440 --> 00:02:42,800
+that are basically just sort of you know drawing on the same bad intel that we've always had access to
+
+22
+00:02:42,800 --> 00:02:50,580
+if you and i talk in five years time what is this what kind of conversation do you hope that we'll be
+
+23
+00:02:50,580 --> 00:02:56,380
+having right now our visions are being written by people whose motivations are often aligned with
+
+24
+00:02:56,380 --> 00:03:03,300
+the profit and growth of a very narrow industry products and technologies should not be dominating
+
+25
+00:03:03,300 --> 00:03:08,880
+the vision for what it looks like to move forward as a human population
+
+26
+00:03:08,880 --> 00:03:16,700
+meredith whitaker there the boss of the signal foundation now to something that more and more of
+

@@ -1,0 +1,26 @@
+[package]
+name = "news-drill"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.104"
+base64 = "0.23.1"
+chrono = "0.4.45"
+clap = { version = "4.6.7", features = ["derive"] }
+dirs = "7.0.0"
+lindera = { version = "6.2.0", features = ["embed-ipadic"] }
+quick-xml = "0.42.0"
+regex = "1.13.1"
+reqwest = { version = "0.13.5", default-features = false, features = ["blocking", "json", "rustls", "multipart", "cookies", "query"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+sha1 = "0.11.0"
+sha2 = "0.11.1"
+tiny_http = "0.12.0"
+toml = "1.1.8"
+url = "2.5.8"
+uuid = { version = "1.29.0", features = ["v4"] }
+webauthn-rs = { version = "0.6.2", features = ["danger-allow-state-serialisation"] }
+webauthn-rs-proto = "0.6.2"
+zip = "9.1.3"

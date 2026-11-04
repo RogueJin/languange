@@ -1,0 +1,56 @@
+1
+00:00:00,000 --> 00:00:09,300
+Hello, live from London, this is BBC News.
+
+2
+00:00:09,900 --> 00:00:15,020
+In the last few minutes, a four-hour truce has begun to enable people trapped without
+
+3
+00:00:15,020 --> 00:00:18,800
+food to leave the Russian-occupied Ukrainian city of Eleshky.
+
+4
+00:00:19,880 --> 00:00:24,660
+Cryptocurrency exchange Binance says billions of dollars' worth of assets are affected in
+
+5
+00:00:24,660 --> 00:00:27,980
+what analysts say may be the biggest ever crypto heist.
+
+6
+00:00:27,980 --> 00:00:33,380
+A 24-year-old athlete and a former government minister are among the victims of the train
+
+7
+00:00:33,380 --> 00:00:35,880
+crash that killed 69 people in Spain.
+
+8
+00:00:36,840 --> 00:00:41,780
+Benjamin Netanyahu's coalition falls short of a majority in Israel's election, with Arab-led
+
+9
+00:00:41,780 --> 00:00:44,480
+parties holding the potential balance of power.
+
+10
+00:00:45,620 --> 00:00:47,040
+And I'm Dequesa Burak.
+
+11
+00:00:47,100 --> 00:00:52,560
+Coming up in your business news, Google's parent company Alphabet loses half a trillion dollars
+
+12
+00:00:52,560 --> 00:00:57,620
+in value after shares plunge over persisting AI concerns.
+
+13
+00:00:57,980 --> 00:01:03,580
+Also coming up, King Charles continues his Caribbean tour in Guyana with focus on environment
+
+14
+00:01:03,580 --> 00:01:05,400
+and sustainability projects.
+

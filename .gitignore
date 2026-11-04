@@ -225,3 +225,12 @@ chore_folder/
 
 services/
 
+
+# news-drill Rust project
+news-drill/target/
+news-drill/data/
+
+# Generated practice audio (500MB+, regenerable via news-drill)
+learning_guide/english/news-practice/**/*.mp3
+learning_guide/english/news-practice/**/*.m4a
+learning_guide/*/book-shadowing/**/audio/

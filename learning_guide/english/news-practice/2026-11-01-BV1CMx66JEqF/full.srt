@@ -1,0 +1,2248 @@
+1
+00:00:00,000 --> 00:00:09,300
+Hello, live from London, this is BBC News.
+
+2
+00:00:09,900 --> 00:00:15,020
+In the last few minutes, a four-hour truce has begun to enable people trapped without
+
+3
+00:00:15,020 --> 00:00:18,800
+food to leave the Russian-occupied Ukrainian city of Eleshky.
+
+4
+00:00:19,880 --> 00:00:24,660
+Cryptocurrency exchange Binance says billions of dollars' worth of assets are affected in
+
+5
+00:00:24,660 --> 00:00:27,980
+what analysts say may be the biggest ever crypto heist.
+
+6
+00:00:27,980 --> 00:00:33,380
+A 24-year-old athlete and a former government minister are among the victims of the train
+
+7
+00:00:33,380 --> 00:00:35,880
+crash that killed 69 people in Spain.
+
+8
+00:00:36,840 --> 00:00:41,780
+Benjamin Netanyahu's coalition falls short of a majority in Israel's election, with Arab-led
+
+9
+00:00:41,780 --> 00:00:44,480
+parties holding the potential balance of power.
+
+10
+00:00:45,620 --> 00:00:47,040
+And I'm Dequesa Burak.
+
+11
+00:00:47,100 --> 00:00:52,560
+Coming up in your business news, Google's parent company Alphabet loses half a trillion dollars
+
+12
+00:00:52,560 --> 00:00:57,620
+in value after shares plunge over persisting AI concerns.
+
+13
+00:00:57,980 --> 00:01:03,580
+Also coming up, King Charles continues his Caribbean tour in Guyana with focus on environment
+
+14
+00:01:03,580 --> 00:01:05,400
+and sustainability projects.
+
+15
+00:01:05,400 --> 00:01:17,660
+Hello, I'm Lucy Gray.
+
+16
+00:01:17,760 --> 00:01:18,880
+Welcome to the programme.
+
+17
+00:01:18,880 --> 00:01:24,280
+In the past few moments, an operation has begun to escort residents who want to leave the Ukrainian
+
+18
+00:01:24,280 --> 00:01:29,220
+town Eleshky, which has been cut off on the front line under Russian occupation since the
+
+19
+00:01:29,220 --> 00:01:30,000
+start of the war.
+
+20
+00:01:30,000 --> 00:01:36,360
+A temporary ceasefire negotiated by U.S. First Lady Melania Trump and Pope Leo has allowed a route
+
+21
+00:01:36,360 --> 00:01:41,340
+to be cleared of mind so people can be driven out after years stuck without power or running water
+
+22
+00:01:41,340 --> 00:01:43,560
+and with food and medicine running out.
+
+23
+00:01:44,080 --> 00:01:48,800
+And in a breaking development, we know that two people who were killed were killed while
+
+24
+00:01:48,800 --> 00:01:50,100
+demining the area.
+
+25
+00:01:50,640 --> 00:01:55,360
+Meanwhile, Russian missiles hit Ukraine's capital last night, bringing the death toll across the
+
+26
+00:01:55,360 --> 00:01:57,860
+country to 20 in the past 24 hours.
+
+27
+00:01:58,260 --> 00:02:01,960
+And Russia says it's downed more than 1,000 Ukrainian Jones.
+
+28
+00:02:02,520 --> 00:02:05,480
+Our correspondent Dan Johnson is in Kyiv with the latest.
+
+29
+00:02:05,880 --> 00:02:09,840
+There's a four-hour window for people to actually get out of this town.
+
+30
+00:02:09,900 --> 00:02:15,220
+They're going to send buses, having cleared the routes, apparently, of mines to create a safe
+
+31
+00:02:15,220 --> 00:02:16,160
+evacuation route.
+
+32
+00:02:16,220 --> 00:02:21,800
+But the risk is clear, how dangerous that operation has been and the sort of threats that still exist.
+
+33
+00:02:21,800 --> 00:02:26,800
+So we know some people are sceptical, are cautious, are nervous of taking this step.
+
+34
+00:02:26,920 --> 00:02:31,300
+Some are wary of leaving their homes because they probably won't have the chance ever to
+
+35
+00:02:31,300 --> 00:02:31,980
+return to them.
+
+36
+00:02:32,280 --> 00:02:35,260
+Some are concerned they're not going to be allowed to take their pets with them.
+
+37
+00:02:35,360 --> 00:02:39,100
+And then there is the bigger concern about the route that they are actually going to be taken
+
+38
+00:02:39,100 --> 00:02:40,520
+on out of this town.
+
+39
+00:02:40,620 --> 00:02:44,060
+That will take them deeper into Russian-controlled territory.
+
+40
+00:02:44,060 --> 00:02:50,300
+They will be driven by Crimea to an air base and then put on a Russian military transport
+
+41
+00:02:50,300 --> 00:02:56,360
+plane to actually fly them to Belarus so that they can return to Ukraine via its northern border.
+
+42
+00:02:56,480 --> 00:02:58,820
+That's a long, convoluted route.
+
+43
+00:02:59,020 --> 00:03:03,000
+And some suspect they either won't make it back, that they'll be interrogated or searched
+
+44
+00:03:03,000 --> 00:03:06,320
+by the Russians and that they may be detained long term.
+
+45
+00:03:06,420 --> 00:03:10,920
+There's also a concern that they may be used as political pawns here, that the Russians may
+
+46
+00:03:10,920 --> 00:03:15,300
+try to take propaganda from this, that even if these residents are allowed out and do
+
+47
+00:03:15,300 --> 00:03:19,820
+make it back to Ukraine, the Russians will present this as some sort of humanitarian gesture
+
+48
+00:03:19,820 --> 00:03:23,520
+on their part, which may gain them advantage with the White House, especially given the
+
+49
+00:03:23,520 --> 00:03:26,840
+involvement of U.S. First Lady Melania Trump in all this.
+
+50
+00:03:26,880 --> 00:03:28,820
+So there are all sorts of risks to this process.
+
+51
+00:03:29,000 --> 00:03:30,040
+But it is significant.
+
+52
+00:03:30,200 --> 00:03:32,580
+This is the biggest ceasefire that we've seen during the war.
+
+53
+00:03:32,580 --> 00:03:35,040
+It covers a bigger area than anyone was expecting.
+
+54
+00:03:35,240 --> 00:03:38,080
+And it has so far held and been respected.
+
+55
+00:03:38,080 --> 00:03:42,560
+So there is a chance of these residents, if they want to take that step, of actually now
+
+56
+00:03:42,560 --> 00:03:44,060
+making it to somewhere safer.
+
+57
+00:03:44,600 --> 00:03:47,540
+And can you tell us a bit more about how this deal came about?
+
+58
+00:03:47,600 --> 00:03:51,980
+You mentioned, of course, the First Lady and also the Pope's involvement in this.
+
+59
+00:03:55,320 --> 00:04:00,760
+Yeah, it's been quite a strange and unusual process that brought this about.
+
+60
+00:04:00,920 --> 00:04:06,000
+The plight of the people in Eleski had been highlighted for many, many months because although
+
+61
+00:04:06,000 --> 00:04:10,220
+communication there was difficult, there were stories emerging of just how desperately people
+
+62
+00:04:10,220 --> 00:04:10,900
+were suffering.
+
+63
+00:04:11,140 --> 00:04:15,100
+So we're told behind the scenes there were attempts, there were plans, and there have
+
+64
+00:04:15,100 --> 00:04:17,940
+been previous attempts to try to get people out.
+
+65
+00:04:18,020 --> 00:04:23,360
+Some people have managed to escape through unofficial means, but only in small numbers.
+
+66
+00:04:23,440 --> 00:04:26,340
+And then apparently it was on the fringes of the U.N.
+
+67
+00:04:26,400 --> 00:04:30,280
+meeting in New York at the start of September when this was drawn to the attention of the
+
+68
+00:04:30,280 --> 00:04:31,240
+U.S. First Lady.
+
+69
+00:04:31,380 --> 00:04:34,400
+And she took a personal, detailed interest.
+
+70
+00:04:34,540 --> 00:04:38,660
+And we're told she's been really closely involved negotiating this with both sides, down to the
+
+71
+00:04:38,660 --> 00:04:43,180
+finest details of exactly who will move and when, how many buses they need.
+
+72
+00:04:43,520 --> 00:04:48,540
+We're not exactly sure how many people have signed up because of those concerns that I've
+
+73
+00:04:48,540 --> 00:04:49,040
+laid out.
+
+74
+00:04:49,160 --> 00:04:53,940
+But this is being talked of as a success already because it's been in place since Tuesday morning
+
+75
+00:04:53,940 --> 00:04:56,000
+and the ceasefire has not been violated.
+
+76
+00:04:56,140 --> 00:04:58,320
+There are no reports of any interruptions to it.
+
+77
+00:04:58,320 --> 00:05:00,600
+It's due to run until Sunday evening.
+
+78
+00:05:00,600 --> 00:05:04,940
+So there's just this one chance today, apparently, for people to get out on buses.
+
+79
+00:05:05,120 --> 00:05:10,040
+Then they're going to use the remaining time to get aid in for any people who choose to remain
+
+80
+00:05:10,040 --> 00:05:11,420
+in that town.
+
+81
+00:05:11,560 --> 00:05:16,220
+There is also a suspicion behind all this that the Russians will be resupplying their soldiers
+
+82
+00:05:16,220 --> 00:05:18,840
+in that region during this truce.
+
+83
+00:05:18,980 --> 00:05:20,320
+It is only a temporary truce.
+
+84
+00:05:20,400 --> 00:05:23,460
+The fighting is expected to resume there from Monday morning.
+
+85
+00:05:23,460 --> 00:05:29,640
+And there is a chance that the fighting is even stronger if the units in that area have been able to
+
+86
+00:05:29,640 --> 00:05:31,060
+reinforce during this time.
+
+87
+00:05:31,220 --> 00:05:35,520
+So this is perhaps, hopefully, a success for the people of Oleski who want to get away.
+
+88
+00:05:35,640 --> 00:05:40,580
+But there are potential reverberations from this that we may not realise fully until next week.
+
+89
+00:05:41,020 --> 00:05:43,280
+Dan Johnson reporting there from Kiev.
+
+90
+00:05:43,280 --> 00:05:49,760
+The world's largest cryptocurrency exchange, Binance, has frozen around $3 billion worth of assets
+
+91
+00:05:49,760 --> 00:05:51,360
+after a suspected hack.
+
+92
+00:05:51,780 --> 00:05:55,620
+The company says it was investigating reports of a potential security issue
+
+93
+00:05:55,620 --> 00:05:57,860
+and assured users that their funds were safe.
+
+94
+00:05:58,340 --> 00:06:01,660
+Analysts say this could be the biggest ever cryptocurrency heist.
+
+95
+00:06:01,960 --> 00:06:05,180
+Our Asia business reporter, Archna Shukla, has this update.
+
+96
+00:06:05,700 --> 00:06:09,580
+It's turning out to be one of the biggest cyber thefts that the world has seen.
+
+97
+00:06:09,580 --> 00:06:12,840
+$6.3 billion worth of digital assets impacted.
+
+98
+00:06:13,260 --> 00:06:17,780
+And it started somewhere as ordinary as an engineer's laptop.
+
+99
+00:06:18,300 --> 00:06:22,680
+You know, Binance, in its statement, has said that their initial checks seem to suggest
+
+100
+00:06:22,680 --> 00:06:27,640
+that it was this laptop that was compromised and possibly gave a way in to the hacker
+
+101
+00:06:27,640 --> 00:06:30,600
+to move some of the funds.
+
+102
+00:06:30,820 --> 00:06:32,660
+And $6.3 billion stolen.
+
+103
+00:06:32,660 --> 00:06:36,980
+But the company says they've frozen assets for half of that amount,
+
+104
+00:06:37,120 --> 00:06:43,800
+which means the hackers would not be able to move or use that fund as of now.
+
+105
+00:06:44,180 --> 00:06:51,480
+But this certainly raises a bit of question mark about, you know, the security of digital assets.
+
+106
+00:06:52,260 --> 00:06:56,100
+You know, and if it can happen to a large crypto exchange like Binance,
+
+107
+00:06:56,100 --> 00:07:02,860
+which has about 300 million registered users and about $160 billion worth of money.
+
+108
+00:07:03,240 --> 00:07:08,520
+You know, it does raise a question for people about the safety of other such platforms.
+
+109
+00:07:08,620 --> 00:07:13,180
+And that's the reason why you're seeing cryptocurrencies from Bitcoin to Ethereum
+
+110
+00:07:13,180 --> 00:07:15,420
+to all the others trading much lower.
+
+111
+00:07:15,540 --> 00:07:19,920
+They've fallen in trade today after the news of this hack came out.
+
+112
+00:07:20,240 --> 00:07:24,480
+While the company has not yet confirmed who could have been behind,
+
+113
+00:07:24,480 --> 00:07:28,480
+there are certain reports from, you know, labs like TRM Labs,
+
+114
+00:07:28,600 --> 00:07:30,160
+which are cybersecurity research firms,
+
+115
+00:07:30,440 --> 00:07:36,220
+saying that there could be links to an North Korea-based hacking group behind this.
+
+116
+00:07:36,400 --> 00:07:37,680
+Binance, we reached out to them.
+
+117
+00:07:37,920 --> 00:07:41,920
+They say they are still trying to investigate the identity of those behind it.
+
+118
+00:07:42,420 --> 00:07:43,760
+Arjuna Shukla reporting.
+
+119
+00:07:44,500 --> 00:07:48,440
+Investigators in Spain say a train involved in a deadly crash on Wednesday
+
+120
+00:07:48,440 --> 00:07:53,000
+was traveling at around 200 kilometers an hour at the time of the disaster.
+
+121
+00:07:53,000 --> 00:07:56,680
+At least 69 people were killed and dozens remain missing.
+
+122
+00:07:57,140 --> 00:08:02,760
+An investigation is underway to understand the cause of the worst rail disaster in Spain in more than a decade.
+
+123
+00:08:03,280 --> 00:08:05,460
+The names of the victims are starting to emerge.
+
+124
+00:08:05,680 --> 00:08:10,040
+Among them are Julieta Gallego, a 24-year-old Spanish long jump athlete,
+
+125
+00:08:10,040 --> 00:08:13,160
+and Fatima Bañez, a former employment minister.
+
+126
+00:08:13,600 --> 00:08:19,040
+Leaked audio recordings published in Spanish media appear to show that a service from Madrid to Seville
+
+127
+00:08:19,040 --> 00:08:23,640
+was given clearance to run at normal speed, even though another train in front had stopped.
+
+128
+00:08:24,080 --> 00:08:28,320
+Sarah Rainsford reports from Toledo, where some of the victims are being treated in hospital.
+
+129
+00:08:28,320 --> 00:08:34,680
+In the fields of central Spain, they work through the night and through the wreckage
+
+130
+00:08:34,680 --> 00:08:39,000
+of a disaster that has killed dozens and shattered this country.
+
+131
+00:08:39,000 --> 00:08:43,440
+At the spot where the two trains collided, there were no more bodies to recover,
+
+132
+00:08:44,240 --> 00:08:46,960
+and work paused for a moment of silence.
+
+133
+00:08:47,680 --> 00:08:50,400
+Some of the injured are being treated here in Toledo.
+
+134
+00:08:50,400 --> 00:08:55,680
+We found Selah in the hospital grounds, making frantic calls.
+
+135
+00:08:56,180 --> 00:09:01,060
+Her father is in intensive care, but she told me she still can't find her mother.
+
+136
+00:09:05,940 --> 00:09:08,640
+They were together when it happened, but got separated.
+
+137
+00:09:09,140 --> 00:09:11,460
+All we know is that mum was given a red sticker.
+
+138
+00:09:11,820 --> 00:09:13,280
+That means she was badly hurt.
+
+139
+00:09:13,740 --> 00:09:14,760
+We don't know where she is.
+
+140
+00:09:15,060 --> 00:09:17,120
+My sister is looking for her in all the hospitals.
+
+141
+00:09:17,120 --> 00:09:21,740
+Some families have taken their search to social media,
+
+142
+00:09:22,400 --> 00:09:26,240
+posting pictures of their loved ones and details about what they were wearing,
+
+143
+00:09:26,760 --> 00:09:28,160
+even their seat on the train.
+
+144
+00:09:29,840 --> 00:09:32,220
+And as the families continue their search,
+
+145
+00:09:32,620 --> 00:09:35,240
+all Spain is looking to understand what happened here.
+
+146
+00:09:35,480 --> 00:09:39,780
+Why one high-speed train full of people ploughed into the back of another.
+
+147
+00:09:40,460 --> 00:09:42,520
+There are now some important clues.
+
+148
+00:09:42,520 --> 00:09:47,560
+Audio, linked to Spanish media,
+
+149
+00:09:47,880 --> 00:09:50,440
+records key conversations between the two drivers
+
+150
+00:09:50,440 --> 00:09:52,420
+and the control centre in Madrid.
+
+151
+00:09:53,120 --> 00:09:57,400
+This is after a computer failure caused several trains on the line to stop.
+
+152
+00:09:58,080 --> 00:10:01,400
+At one point, an operator tells the Renfe train driver
+
+153
+00:10:01,400 --> 00:10:03,960
+to resume his journey at normal speed.
+
+154
+00:10:04,500 --> 00:10:06,500
+Normal speed, the driver checks.
+
+155
+00:10:07,040 --> 00:10:08,000
+He's told yes.
+
+156
+00:10:08,000 --> 00:10:11,520
+But up the line, an Irio train has also stopped.
+
+157
+00:10:12,240 --> 00:10:15,840
+The driver there informs the control centre she's just outside Urda.
+
+158
+00:10:16,600 --> 00:10:19,180
+Minutes later, she's told her train can restart.
+
+159
+00:10:20,040 --> 00:10:23,420
+She then calls back and tells the controller the train won't move.
+
+160
+00:10:24,460 --> 00:10:27,140
+That suggests the controller knew the line was blocked,
+
+161
+00:10:27,620 --> 00:10:30,020
+five minutes before the fatal crash.
+
+162
+00:10:30,020 --> 00:10:32,740
+But there are questions, too,
+
+163
+00:10:32,860 --> 00:10:35,580
+about the signal system that failed in the first place
+
+164
+00:10:35,580 --> 00:10:39,860
+and why this is the second disaster on Spain's railways this year.
+
+165
+00:10:40,860 --> 00:10:45,680
+So that's the king arriving here at the hospital in Toledo
+
+166
+00:10:45,680 --> 00:10:47,620
+to meet medical staff here
+
+167
+00:10:47,620 --> 00:10:50,640
+and also some of the victims of this train disaster here
+
+168
+00:10:50,640 --> 00:10:53,660
+to provide some comfort at a time of great national tragedy,
+
+169
+00:10:53,880 --> 00:10:55,600
+but also a time of some tension.
+
+170
+00:10:55,600 --> 00:10:59,840
+King Felipe called the crash a devastating blow
+
+171
+00:10:59,840 --> 00:11:03,100
+and said an investigation would determine how it happened.
+
+172
+00:11:04,320 --> 00:11:06,360
+So many families want answers.
+
+173
+00:11:07,060 --> 00:11:09,060
+Sarah Rainsford, BBC News, Toledo.
+
+174
+00:11:10,320 --> 00:11:12,400
+We can speak now to our correspondent,
+
+175
+00:11:12,540 --> 00:11:15,960
+Rajini Vajanathan, who is in Toledo for us.
+
+176
+00:11:16,140 --> 00:11:18,980
+Talk us through what we know about what happened, Rajini.
+
+177
+00:11:21,820 --> 00:11:23,760
+I'm going to start by telling you where I am.
+
+178
+00:11:23,760 --> 00:11:26,880
+We're outside the university hospital here in Toledo,
+
+179
+00:11:27,040 --> 00:11:30,900
+and that is where many of the victims are being treated.
+
+180
+00:11:31,560 --> 00:11:36,220
+We had a visit here yesterday from the King and Queen of Spain.
+
+181
+00:11:36,320 --> 00:11:38,900
+They visited some of the survivors of the crash
+
+182
+00:11:38,900 --> 00:11:42,980
+and relatives of those who have been killed as well.
+
+183
+00:11:43,420 --> 00:11:45,760
+Now, dozens are being treated in hospitals still,
+
+184
+00:11:46,440 --> 00:11:49,560
+and we understand that maybe around a dozen people
+
+185
+00:11:49,560 --> 00:11:52,320
+are in intensive care with serious injuries,
+
+186
+00:11:52,320 --> 00:11:56,900
+so still really a very difficult time for families at the moment.
+
+187
+00:11:57,200 --> 00:12:01,020
+Let's take you to the scene live at the crash site now,
+
+188
+00:12:01,120 --> 00:12:03,740
+because, of course, the investigations are continuing
+
+189
+00:12:03,740 --> 00:12:05,860
+into what caused that crash.
+
+190
+00:12:05,960 --> 00:12:07,780
+We saw there in Sarah's report
+
+191
+00:12:07,780 --> 00:12:10,040
+some of the questions that have been raised now
+
+192
+00:12:10,040 --> 00:12:12,400
+following the release of that recording.
+
+193
+00:12:12,960 --> 00:12:15,000
+Perhaps we'll talk about that in a second,
+
+194
+00:12:15,120 --> 00:12:17,560
+but, of course, those investigations at the crash site
+
+195
+00:12:17,560 --> 00:12:20,300
+are also focused, we were down there yesterday, Lucy,
+
+196
+00:12:20,300 --> 00:12:25,160
+on retrieving any DNA that can help with that identification process.
+
+197
+00:12:25,760 --> 00:12:28,480
+And that is the biggest challenge for families at the moment.
+
+198
+00:12:28,620 --> 00:12:32,020
+Not too far from here is the Forensic Centre in Toledo,
+
+199
+00:12:32,140 --> 00:12:34,880
+and family members have been giving DNA samples
+
+200
+00:12:34,880 --> 00:12:38,980
+as a way of trying to do that verification on identification.
+
+201
+00:12:38,980 --> 00:12:41,540
+It's a very difficult time, of course, for them,
+
+202
+00:12:42,000 --> 00:12:43,520
+because they need to get closure,
+
+203
+00:12:43,520 --> 00:12:47,780
+and no official list of the victims has been released so far.
+
+204
+00:12:47,900 --> 00:12:51,280
+But names are starting to emerge via other means.
+
+205
+00:12:51,380 --> 00:12:55,000
+We know, for example, that a promising young athlete,
+
+206
+00:12:55,340 --> 00:12:59,660
+24-year-old Julieta Galejo, was among the victims.
+
+207
+00:13:00,200 --> 00:13:03,440
+She was a long jumper with a club,
+
+208
+00:13:03,620 --> 00:13:06,820
+a Madrid athletics club called AD Sprint,
+
+209
+00:13:07,080 --> 00:13:08,200
+the club writing on Instagram
+
+210
+00:13:08,200 --> 00:13:11,540
+that the entire club was heartbroken.
+
+211
+00:13:12,020 --> 00:13:14,420
+One of Julieta's colleagues saying,
+
+212
+00:13:14,520 --> 00:13:17,320
+there are blows that strike at the very heart of the athletics family.
+
+213
+00:13:17,760 --> 00:13:19,840
+The sport mourns the passing of Julieta,
+
+214
+00:13:20,140 --> 00:13:23,800
+a life ahead of her that has been unjustifiably extinguished.
+
+215
+00:13:24,280 --> 00:13:27,840
+Another victim that we know about as well is Fatima Benez,
+
+216
+00:13:27,940 --> 00:13:30,200
+a 59-year-old former employment minister
+
+217
+00:13:30,200 --> 00:13:31,760
+with the Spanish government.
+
+218
+00:13:31,760 --> 00:13:36,560
+She served in Spain's government from 2011 to 2018,
+
+219
+00:13:37,060 --> 00:13:42,760
+and she was the chair of the Spanish Confederation of Business Organisations,
+
+220
+00:13:42,840 --> 00:13:45,660
+that organisation confirming on social media
+
+221
+00:13:45,660 --> 00:13:48,440
+that she was among the victims.
+
+222
+00:13:48,900 --> 00:13:52,320
+We also know that a member of Spain's civil guard
+
+223
+00:13:52,320 --> 00:13:54,540
+was killed in that crash,
+
+224
+00:13:54,600 --> 00:13:56,140
+and also a tax lawyer,
+
+225
+00:13:56,380 --> 00:13:59,680
+but really very few names released at the moment.
+
+226
+00:13:59,680 --> 00:14:02,840
+And I think that's underpinned by what we said before, Lucy,
+
+227
+00:14:03,040 --> 00:14:05,260
+and that is that the process of formal identification
+
+228
+00:14:05,260 --> 00:14:07,640
+is still very much continuing.
+
+229
+00:14:08,100 --> 00:14:11,560
+Yes, such a harrowing rate for the relatives of those affected.
+
+230
+00:14:12,040 --> 00:14:14,780
+Just talk us through then a little bit more about those recordings
+
+231
+00:14:14,780 --> 00:14:18,360
+that have emerged that we heard about in Sarah's piece a little earlier,
+
+232
+00:14:18,420 --> 00:14:22,900
+about the exchanges giving permission for the train to continue on its path.
+
+233
+00:14:25,880 --> 00:14:26,360
+Indeed.
+
+234
+00:14:26,360 --> 00:14:28,800
+So it was on Wednesday in the aftermath of that crash
+
+235
+00:14:28,800 --> 00:14:31,360
+that we heard from the Spanish transport minister
+
+236
+00:14:31,360 --> 00:14:34,420
+saying that the course, as they knew it so far,
+
+237
+00:14:34,760 --> 00:14:38,060
+of the collision was a combination of a computer failure
+
+238
+00:14:38,060 --> 00:14:41,180
+of the signalling system, but also human error.
+
+239
+00:14:41,520 --> 00:14:44,520
+And then on Thursday, we got the release of these recordings
+
+240
+00:14:44,520 --> 00:14:49,660
+between the controller who had taken over control of the line
+
+241
+00:14:49,660 --> 00:14:50,860
+when the signalling went down,
+
+242
+00:14:50,940 --> 00:14:52,860
+the conversations that he had had
+
+243
+00:14:52,860 --> 00:14:55,120
+with the drivers of the two trains that collided.
+
+244
+00:14:55,120 --> 00:14:58,800
+And we saw some of that in Sarah Rainsford's report there,
+
+245
+00:14:59,120 --> 00:15:04,620
+question marks over why he authorised that moving train to go
+
+246
+00:15:04,620 --> 00:15:08,360
+when another one was still stranded on the very same line.
+
+247
+00:15:08,540 --> 00:15:09,980
+But I think it's important to stress,
+
+248
+00:15:10,040 --> 00:15:13,320
+and I've spoken to the head of a very important union here in Spain
+
+249
+00:15:13,320 --> 00:15:20,400
+who very much feels that the controller is being scapegoated by all of this.
+
+250
+00:15:20,480 --> 00:15:23,260
+They think it was unfair that these recordings were leaked,
+
+251
+00:15:23,260 --> 00:15:26,940
+and they are very concerned that the blame is being put on this controller
+
+252
+00:15:26,940 --> 00:15:28,620
+before we know the full facts.
+
+253
+00:15:28,700 --> 00:15:31,200
+He also said that the controllers that work in these jobs
+
+254
+00:15:31,200 --> 00:15:32,900
+have very, very stressful jobs,
+
+255
+00:15:33,060 --> 00:15:36,160
+and the bigger picture needs to be part of that conversation.
+
+256
+00:15:36,620 --> 00:15:38,220
+An implication as well from him,
+
+257
+00:15:38,460 --> 00:15:41,880
+that the government is trying to pin the blame on the controller
+
+258
+00:15:41,880 --> 00:15:45,360
+and train operators, or train drivers, I should say,
+
+259
+00:15:45,500 --> 00:15:48,540
+rather than actually on the government.
+
+260
+00:15:48,540 --> 00:15:52,120
+And they blame poor investment in the train system.
+
+261
+00:15:52,340 --> 00:15:54,560
+Of course, that investigation, though, is continuing.
+
+262
+00:15:55,120 --> 00:15:56,120
+OK, thanks very much.
+
+263
+00:15:56,180 --> 00:15:58,820
+Rajini Vajanathan there for us in Toledo.
+
+264
+00:15:59,400 --> 00:16:01,200
+This is BBC News still to come.
+
+265
+00:16:01,200 --> 00:16:05,160
+The world of film and theatre remembers Sir Patrick Stewart
+
+266
+00:16:05,160 --> 00:16:07,640
+following his death at the age of 86.
+
+267
+00:16:08,280 --> 00:16:11,260
+Around the world and across the UK, this is BBC News.
+
+268
+00:16:14,940 --> 00:16:16,480
+This is BBC News.
+
+269
+00:16:16,720 --> 00:16:19,600
+The film and television industry has been paying tribute
+
+270
+00:16:19,600 --> 00:16:23,080
+to Sir Patrick Stewart, who has died at the age of 86.
+
+271
+00:16:23,300 --> 00:16:26,980
+The actor was known to millions for his roles in Star Trek and X-Men.
+
+272
+00:16:26,980 --> 00:16:29,900
+The Royal Shakespeare Company, where he made his name on stage,
+
+273
+00:16:30,020 --> 00:16:31,560
+described him as a colossus.
+
+274
+00:16:31,800 --> 00:16:34,500
+Our arts correspondent David Sillito looks back at his life.
+
+275
+00:16:36,840 --> 00:16:40,500
+Captain's log, stardate 4-1-1-5-3.7.
+
+276
+00:16:41,220 --> 00:16:44,640
+When Patrick Stewart took on the role of Captain Jean-Luc Picard,
+
+277
+00:16:44,860 --> 00:16:47,200
+he didn't bother unpacking his suitcase.
+
+278
+00:16:48,860 --> 00:16:51,960
+The idea of a bald English Shakespearean actor
+
+279
+00:16:51,960 --> 00:16:54,400
+doing a reboot of an old American TV show
+
+280
+00:16:54,400 --> 00:16:56,960
+was he felt doomed to failure.
+
+281
+00:16:57,720 --> 00:16:59,220
+Would you mind identifying...
+
+282
+00:16:59,220 --> 00:17:00,360
+How wrong he was.
+
+283
+00:17:00,620 --> 00:17:02,680
+Of course, it might have been different
+
+284
+00:17:02,680 --> 00:17:04,920
+if he'd stuck to his original accent.
+
+285
+00:17:05,560 --> 00:17:06,360
+Fire all weapons.
+
+286
+00:17:07,060 --> 00:17:09,060
+He did toy with the Yorkshire accent.
+
+287
+00:17:09,320 --> 00:17:12,240
+It was incomprehensible to the producers in Hollywood.
+
+288
+00:17:12,500 --> 00:17:13,180
+Can you imagine?
+
+289
+00:17:14,500 --> 00:17:15,040
+Space.
+
+290
+00:17:15,700 --> 00:17:16,520
+Final frontier.
+
+291
+00:17:17,940 --> 00:17:20,560
+Born near Dewsbury, his childhood was tough,
+
+292
+00:17:20,800 --> 00:17:22,140
+but what changed everything
+
+293
+00:17:22,140 --> 00:17:25,360
+was the theatre, where he met a young Brian Blessed.
+
+294
+00:17:25,900 --> 00:17:27,620
+Acting was his escape.
+
+295
+00:17:28,620 --> 00:17:30,100
+When there was an audience there
+
+296
+00:17:30,100 --> 00:17:31,340
+and the lights were turned on
+
+297
+00:17:31,340 --> 00:17:33,540
+and people were sitting in the darkness looking at me,
+
+298
+00:17:33,960 --> 00:17:35,520
+I never had stage fright.
+
+299
+00:17:36,020 --> 00:17:39,780
+I never felt embarrassed in any way.
+
+300
+00:17:39,780 --> 00:17:41,860
+I was totally at home.
+
+301
+00:17:42,020 --> 00:17:44,200
+His heart, ticked from his brain,
+
+302
+00:17:44,460 --> 00:17:46,160
+from time, what should not then be spared?
+
+303
+00:17:46,600 --> 00:17:48,620
+Shakespeare was his great love.
+
+304
+00:17:49,060 --> 00:17:50,300
+All that has happened...
+
+305
+00:17:50,300 --> 00:17:52,260
+And there were many roles on television,
+
+306
+00:17:52,420 --> 00:17:53,840
+but never quite stardom.
+
+307
+00:17:53,980 --> 00:17:54,780
+You can have the duck.
+
+308
+00:17:55,740 --> 00:17:57,540
+I don't want the game to end.
+
+309
+00:17:57,860 --> 00:18:00,500
+Star Trek, the next generation, changed everything.
+
+310
+00:18:00,820 --> 00:18:02,040
+His great friend Ian McKellen
+
+311
+00:18:02,040 --> 00:18:03,400
+said Hollywood science fiction
+
+312
+00:18:03,400 --> 00:18:06,040
+would derail his classical stage career,
+
+313
+00:18:06,180 --> 00:18:08,680
+but it was a role he returned to again and again.
+
+314
+00:18:09,280 --> 00:18:10,580
+He even at one point met
+
+315
+00:18:10,580 --> 00:18:13,000
+the screen captain he'd replaced.
+
+316
+00:18:13,460 --> 00:18:15,060
+James T. Kirk.
+
+317
+00:18:15,060 --> 00:18:16,820
+In a statement William Shatner said
+
+318
+00:18:16,820 --> 00:18:18,920
+it was heartbreaking to lose a friend
+
+319
+00:18:18,920 --> 00:18:21,580
+who had brought such grace and humanity to the role.
+
+320
+00:18:22,300 --> 00:18:24,000
+And that warning from Ian McKellen?
+
+321
+00:18:24,480 --> 00:18:26,980
+In The X-Men, they appeared together.
+
+322
+00:18:27,980 --> 00:18:28,500
+Glams.
+
+323
+00:18:29,420 --> 00:18:30,980
+And the big screen didn't stop him
+
+324
+00:18:30,980 --> 00:18:32,320
+from returning to the theatre.
+
+325
+00:18:32,680 --> 00:18:33,520
+Here, Macbeth.
+
+326
+00:18:34,000 --> 00:18:34,740
+And this...
+
+327
+00:18:34,740 --> 00:18:35,320
+Say something.
+
+328
+00:18:35,680 --> 00:18:37,160
+...once again with his old friend
+
+329
+00:18:37,160 --> 00:18:38,460
+in Waiting for Godot.
+
+330
+00:18:38,920 --> 00:18:40,340
+Say anything at all?
+
+331
+00:18:40,620 --> 00:18:41,660
+What do we do now?
+
+332
+00:18:41,740 --> 00:18:42,500
+Wait for Godot.
+
+333
+00:18:42,500 --> 00:18:45,360
+And the roles kept coming.
+
+334
+00:18:45,940 --> 00:18:47,640
+Indeed, this Avengers movie,
+
+335
+00:18:47,980 --> 00:18:49,300
+his last Hollywood epic,
+
+336
+00:18:49,800 --> 00:18:51,000
+is yet to be released.
+
+337
+00:18:52,340 --> 00:18:55,240
+It will become his screen farewell,
+
+338
+00:18:55,900 --> 00:18:58,380
+fittingly here with his old friend.
+
+339
+00:19:01,660 --> 00:19:02,900
+Sir Patrick Stewart.
+
+340
+00:19:03,040 --> 00:19:04,720
+Well, Aaron Couch is the film editor
+
+341
+00:19:04,720 --> 00:19:05,920
+at The Hollywood Reporter.
+
+342
+00:19:06,320 --> 00:19:07,820
+He told us about his reactions
+
+343
+00:19:07,820 --> 00:19:09,600
+to the death of Sir Patrick Stewart.
+
+344
+00:19:09,600 --> 00:19:13,740
+It's rare to have a death like this.
+
+345
+00:19:13,980 --> 00:19:15,080
+You know, we see...
+
+346
+00:19:15,600 --> 00:19:17,260
+We lose celebrities all the time,
+
+347
+00:19:17,380 --> 00:19:19,440
+but very rarely do you find one
+
+348
+00:19:19,440 --> 00:19:20,420
+like Patrick Stewart,
+
+349
+00:19:20,640 --> 00:19:23,620
+who was really beloved and respected
+
+350
+00:19:23,620 --> 00:19:25,900
+by everyone.
+
+351
+00:19:26,780 --> 00:19:28,000
+It was a shock.
+
+352
+00:19:28,680 --> 00:19:29,720
+86 years old,
+
+353
+00:19:29,940 --> 00:19:30,820
+but you still...
+
+354
+00:19:30,820 --> 00:19:32,040
+You feel like he was a person
+
+355
+00:19:32,040 --> 00:19:33,240
+that was going to be around forever.
+
+356
+00:19:33,560 --> 00:19:34,400
+So I just...
+
+357
+00:19:34,400 --> 00:19:35,620
+I kept hearing shock
+
+358
+00:19:35,620 --> 00:19:37,200
+when I was talking to people today.
+
+359
+00:19:37,200 --> 00:19:38,580
+I mean, earlier this year,
+
+360
+00:19:38,640 --> 00:19:39,740
+he dismissed the rumours,
+
+361
+00:19:39,860 --> 00:19:40,260
+didn't he,
+
+362
+00:19:40,280 --> 00:19:42,140
+that he was going to retire.
+
+363
+00:19:42,960 --> 00:19:44,460
+And in fact, his family,
+
+364
+00:19:44,600 --> 00:19:46,040
+just picking up on your thoughts there,
+
+365
+00:19:46,920 --> 00:19:48,200
+you said it's rare.
+
+366
+00:19:48,720 --> 00:19:51,240
+His family very publicly
+
+367
+00:19:51,240 --> 00:19:52,500
+described his death
+
+368
+00:19:52,500 --> 00:19:55,000
+as brief and a poignant journey.
+
+369
+00:19:55,420 --> 00:19:57,000
+How unusual is that?
+
+370
+00:19:57,000 --> 00:20:00,560
+You know, the last time I saw him...
+
+371
+00:20:00,560 --> 00:20:02,160
+Saw him in public here in L.A.
+
+372
+00:20:02,160 --> 00:20:03,280
+was two years ago.
+
+373
+00:20:03,480 --> 00:20:05,160
+He looked very healthy and happy.
+
+374
+00:20:05,280 --> 00:20:06,540
+He was chatting with people.
+
+375
+00:20:07,220 --> 00:20:08,280
+People didn't really know
+
+376
+00:20:08,280 --> 00:20:10,080
+that he was struggling or sick.
+
+377
+00:20:10,140 --> 00:20:11,620
+And it, like the family said,
+
+378
+00:20:11,700 --> 00:20:13,140
+probably was pretty short.
+
+379
+00:20:13,920 --> 00:20:15,140
+But, yeah, I mean, it's...
+
+380
+00:20:15,140 --> 00:20:18,100
+It's rare to have somebody
+
+381
+00:20:18,100 --> 00:20:19,780
+kind of suffering
+
+382
+00:20:19,780 --> 00:20:22,020
+and people having no idea, really.
+
+383
+00:20:22,100 --> 00:20:23,640
+Even though, again, 86 years old,
+
+384
+00:20:23,720 --> 00:20:25,000
+that could be expected,
+
+385
+00:20:25,140 --> 00:20:26,520
+but nobody really had a clue.
+
+386
+00:20:27,560 --> 00:20:29,620
+Aaron Couch there, Hollywood reporter,
+
+387
+00:20:30,040 --> 00:20:32,400
+talking about the death of Sir Patrick Stewart.
+
+388
+00:20:33,340 --> 00:20:34,980
+Final results from Israel's election
+
+389
+00:20:34,980 --> 00:20:37,280
+have confirmed that Benjamin Netanyahu's coalition
+
+390
+00:20:37,280 --> 00:20:39,020
+has finished ahead of the opposition,
+
+391
+00:20:39,280 --> 00:20:41,580
+but they have lost their majority in Parliament.
+
+392
+00:20:42,100 --> 00:20:44,320
+The Prime Minister's bloc won 53 seats
+
+393
+00:20:44,320 --> 00:20:46,500
+as Arab-led parties secured 19,
+
+394
+00:20:47,020 --> 00:20:48,460
+making them potential kingmakers
+
+395
+00:20:48,460 --> 00:20:50,700
+in negotiations to form a government.
+
+396
+00:20:51,100 --> 00:20:52,420
+James Landell is in Jerusalem.
+
+397
+00:20:53,420 --> 00:20:54,960
+Well, essentially, the counting's over.
+
+398
+00:20:54,960 --> 00:20:57,340
+The deadlock is confirmed.
+
+399
+00:20:57,980 --> 00:21:01,020
+No political group in Israel's parliament
+
+400
+00:21:01,020 --> 00:21:02,660
+has a majority.
+
+401
+00:21:02,940 --> 00:21:06,800
+That means that now the horse trading will begin.
+
+402
+00:21:06,980 --> 00:21:08,780
+Essentially, what's going to happen next
+
+403
+00:21:08,780 --> 00:21:11,340
+is Israel's president, Isaac Herzog,
+
+404
+00:21:11,700 --> 00:21:13,520
+will have to choose which party leader
+
+405
+00:21:13,520 --> 00:21:14,780
+he believes has the best chance
+
+406
+00:21:14,780 --> 00:21:15,600
+of forming a government.
+
+407
+00:21:15,600 --> 00:21:18,360
+He will invite that person to form a government.
+
+408
+00:21:18,780 --> 00:21:19,860
+They've then effectively got,
+
+409
+00:21:20,000 --> 00:21:22,100
+initially, four, maybe six weeks
+
+410
+00:21:22,100 --> 00:21:24,640
+to try and get a coalition together.
+
+411
+00:21:24,800 --> 00:21:25,500
+For that to happen,
+
+412
+00:21:25,580 --> 00:21:28,080
+it will require a large number of parties
+
+413
+00:21:28,080 --> 00:21:31,160
+to change their established positions
+
+414
+00:21:31,160 --> 00:21:32,520
+and pre-election commitments
+
+415
+00:21:32,520 --> 00:21:33,600
+about who they would sit with
+
+416
+00:21:33,600 --> 00:21:34,760
+and what their policies are.
+
+417
+00:21:34,760 --> 00:21:38,680
+Essentially, if he invites Mr Netanyahu,
+
+418
+00:21:38,780 --> 00:21:39,380
+the Prime Minister,
+
+419
+00:21:39,480 --> 00:21:41,120
+to try to make a government,
+
+420
+00:21:41,860 --> 00:21:43,160
+he's going to have to try and peel off
+
+421
+00:21:43,160 --> 00:21:44,340
+parties from the opposition,
+
+422
+00:21:45,140 --> 00:21:46,640
+maybe shedding some of his
+
+423
+00:21:46,640 --> 00:21:48,920
+ultra-Orthodox Serb allies.
+
+424
+00:21:49,580 --> 00:21:50,820
+Equally, the opposition leader,
+
+425
+00:21:50,920 --> 00:21:51,580
+Mr Eisencott,
+
+426
+00:21:51,640 --> 00:21:53,320
+he's somehow got to see if it's possible,
+
+427
+00:21:53,880 --> 00:21:55,200
+A, to form a unity government
+
+428
+00:21:55,200 --> 00:21:56,260
+with Mr Netanyahu,
+
+429
+00:21:56,260 --> 00:21:58,220
+or maybe even win the support
+
+430
+00:21:58,220 --> 00:21:59,880
+of the Arab-Israeli parties.
+
+431
+00:21:59,880 --> 00:22:01,140
+Because if you put the opposition
+
+432
+00:22:01,140 --> 00:22:03,440
+Jewish Zionist parties
+
+433
+00:22:03,440 --> 00:22:04,820
+with the Arab parties together,
+
+434
+00:22:05,200 --> 00:22:06,320
+they would have a clear majority.
+
+435
+00:22:06,480 --> 00:22:07,780
+But there are huge bars
+
+436
+00:22:07,780 --> 00:22:10,340
+to a lot of these deals being done.
+
+437
+00:22:10,620 --> 00:22:12,120
+And I think we're only at the start
+
+438
+00:22:12,120 --> 00:22:13,300
+of what could be a very,
+
+439
+00:22:13,440 --> 00:22:14,540
+very long process here.
+
+440
+00:22:14,680 --> 00:22:15,660
+And if they fail,
+
+441
+00:22:16,360 --> 00:22:18,260
+then more elections would ensue.
+
+442
+00:22:18,980 --> 00:22:20,300
+James Landale reporting.
+
+443
+00:22:20,840 --> 00:22:21,980
+A court in the Philippines
+
+444
+00:22:21,980 --> 00:22:23,320
+has approved a warrant
+
+445
+00:22:23,320 --> 00:22:24,360
+permitting the police
+
+446
+00:22:24,360 --> 00:22:25,540
+to examine material
+
+447
+00:22:25,540 --> 00:22:27,120
+taken from the former home
+
+448
+00:22:27,120 --> 00:22:28,120
+of Thomas Markle,
+
+449
+00:22:28,460 --> 00:22:29,440
+the father of Meghan,
+
+450
+00:22:29,440 --> 00:22:30,440
+Prince Harry's wife.
+
+451
+00:22:30,760 --> 00:22:32,620
+It's alleged to contain images
+
+452
+00:22:32,620 --> 00:22:34,480
+showing the sexual abuse of children.
+
+453
+00:22:35,000 --> 00:22:37,000
+Mr Markle denies all the allegations.
+
+454
+00:22:37,400 --> 00:22:38,480
+Our correspondent Jonathan Head
+
+455
+00:22:38,480 --> 00:22:39,460
+has this update
+
+456
+00:22:39,460 --> 00:22:40,680
+from Cebu in the Philippines.
+
+457
+00:22:42,140 --> 00:22:43,620
+I'm standing outside
+
+458
+00:22:43,620 --> 00:22:44,820
+the police headquarters
+
+459
+00:22:44,820 --> 00:22:46,600
+of Watson's Regional 7
+
+460
+00:22:46,600 --> 00:22:48,520
+here in the city of Cebu.
+
+461
+00:22:48,520 --> 00:22:49,320
+And this is where
+
+462
+00:22:49,320 --> 00:22:51,280
+all the material that was taken
+
+463
+00:22:51,280 --> 00:22:53,800
+from the home of Meghan Markle's father
+
+464
+00:22:53,800 --> 00:22:56,160
+has been kept for the past week
+
+465
+00:22:56,160 --> 00:22:56,920
+while they've been waiting
+
+466
+00:22:56,920 --> 00:22:58,000
+for this court warrant
+
+467
+00:22:58,000 --> 00:22:59,900
+to approve them going through it
+
+468
+00:22:59,900 --> 00:23:01,520
+and examining what's in it
+
+469
+00:23:01,520 --> 00:23:03,080
+and to try to establish
+
+470
+00:23:03,080 --> 00:23:04,600
+who downloaded it,
+
+471
+00:23:04,660 --> 00:23:05,800
+who's responsible for it.
+
+472
+00:23:05,840 --> 00:23:07,040
+They've got that warrant now
+
+473
+00:23:07,040 --> 00:23:08,160
+and they have told us
+
+474
+00:23:08,160 --> 00:23:09,100
+they've already started
+
+475
+00:23:09,100 --> 00:23:10,440
+going through a number
+
+476
+00:23:10,440 --> 00:23:11,160
+of those items.
+
+477
+00:23:11,280 --> 00:23:12,520
+They've got six cell phones
+
+478
+00:23:12,520 --> 00:23:13,480
+they'll be going through.
+
+479
+00:23:13,600 --> 00:23:15,400
+There are some CDs, DVDs,
+
+480
+00:23:15,460 --> 00:23:16,120
+hard drives,
+
+481
+00:23:16,560 --> 00:23:17,740
+other computer components.
+
+482
+00:23:17,740 --> 00:23:20,500
+And they talk about other items
+
+483
+00:23:20,500 --> 00:23:22,340
+in these four large boxes
+
+484
+00:23:22,340 --> 00:23:23,500
+of possessions
+
+485
+00:23:23,500 --> 00:23:24,480
+that were discovered
+
+486
+00:23:24,480 --> 00:23:27,040
+by Thomas Markle's son,
+
+487
+00:23:27,220 --> 00:23:28,300
+Meghan Markle's half-brother.
+
+488
+00:23:28,760 --> 00:23:30,840
+He says he accidentally found it
+
+489
+00:23:30,840 --> 00:23:31,220
+in the home.
+
+490
+00:23:31,300 --> 00:23:32,240
+His father's gone back
+
+491
+00:23:32,240 --> 00:23:33,120
+to the United States
+
+492
+00:23:33,120 --> 00:23:34,180
+for medical treatment
+
+493
+00:23:34,180 --> 00:23:35,460
+and then discovered
+
+494
+00:23:35,460 --> 00:23:36,000
+what he said
+
+495
+00:23:36,000 --> 00:23:37,400
+were really shocking images
+
+496
+00:23:37,400 --> 00:23:38,860
+on one of the phones.
+
+497
+00:23:39,400 --> 00:23:40,200
+He's described
+
+498
+00:23:40,200 --> 00:23:41,540
+what he saw as disgusting.
+
+499
+00:23:42,180 --> 00:23:43,480
+We have had it confirmed
+
+500
+00:23:43,480 --> 00:23:44,900
+by sources
+
+501
+00:23:44,900 --> 00:23:46,520
+close to the Philippines authorities
+
+502
+00:23:46,520 --> 00:23:47,740
+that although they haven't examined
+
+503
+00:23:47,740 --> 00:23:48,340
+them formally,
+
+504
+00:23:48,880 --> 00:23:49,940
+what they've seen there
+
+505
+00:23:49,940 --> 00:23:51,680
+does provide evidence
+
+506
+00:23:51,680 --> 00:23:53,500
+of very serious crimes,
+
+507
+00:23:53,600 --> 00:23:54,920
+of abuses of children.
+
+508
+00:23:55,560 --> 00:23:56,280
+They, of course,
+
+509
+00:23:56,360 --> 00:23:56,840
+will also,
+
+510
+00:23:56,980 --> 00:23:57,800
+when they go through
+
+511
+00:23:57,800 --> 00:23:58,940
+those devices,
+
+512
+00:23:59,400 --> 00:23:59,920
+want to see
+
+513
+00:23:59,920 --> 00:24:00,940
+if they can identify
+
+514
+00:24:00,940 --> 00:24:02,120
+any victims.
+
+515
+00:24:02,560 --> 00:24:03,340
+Now, some of that material
+
+516
+00:24:03,340 --> 00:24:04,240
+is very old.
+
+517
+00:24:04,500 --> 00:24:05,860
+A lot of it might have been acquired
+
+518
+00:24:05,860 --> 00:24:06,920
+or produced
+
+519
+00:24:06,920 --> 00:24:08,320
+in different countries.
+
+520
+00:24:08,400 --> 00:24:08,820
+It's going to be
+
+521
+00:24:08,820 --> 00:24:10,160
+quite a complicated case.
+
+522
+00:24:10,680 --> 00:24:12,560
+And the Philippines authorities
+
+523
+00:24:12,560 --> 00:24:13,460
+are stressing to us
+
+524
+00:24:13,460 --> 00:24:14,340
+they want this case
+
+525
+00:24:14,340 --> 00:24:15,360
+to be watertight.
+
+526
+00:24:15,360 --> 00:24:16,320
+They take
+
+527
+00:24:16,320 --> 00:24:18,240
+the abuse of children
+
+528
+00:24:18,240 --> 00:24:19,080
+for the production
+
+529
+00:24:19,080 --> 00:24:20,840
+of sexual material
+
+530
+00:24:20,840 --> 00:24:22,260
+very seriously here
+
+531
+00:24:22,260 --> 00:24:23,560
+because it's a known problem.
+
+532
+00:24:23,840 --> 00:24:24,400
+So they want
+
+533
+00:24:24,400 --> 00:24:25,680
+to bring whoever's
+
+534
+00:24:25,680 --> 00:24:26,740
+responsible for that
+
+535
+00:24:26,740 --> 00:24:27,660
+to justice.
+
+536
+00:24:27,900 --> 00:24:29,120
+There's also the issue
+
+537
+00:24:29,120 --> 00:24:30,780
+of a possible extradition
+
+538
+00:24:30,780 --> 00:24:31,900
+if they decide
+
+539
+00:24:31,900 --> 00:24:33,360
+to file criminal charges
+
+540
+00:24:33,360 --> 00:24:35,460
+against Meghan Markle's father.
+
+541
+00:24:35,840 --> 00:24:36,340
+And we don't know
+
+542
+00:24:36,340 --> 00:24:36,940
+if that will happen.
+
+543
+00:24:37,280 --> 00:24:37,960
+They would then need
+
+544
+00:24:37,960 --> 00:24:39,160
+to have a strong case
+
+545
+00:24:39,160 --> 00:24:40,240
+to get him extradited
+
+546
+00:24:40,240 --> 00:24:41,660
+here to the Philippines.
+
+547
+00:24:41,940 --> 00:24:42,560
+So they've got
+
+548
+00:24:42,560 --> 00:24:43,480
+a lot of work to do.
+
+549
+00:24:43,480 --> 00:24:44,600
+They hope to be able
+
+550
+00:24:44,600 --> 00:24:46,360
+to decide on
+
+551
+00:24:46,360 --> 00:24:47,060
+what kind of case
+
+552
+00:24:47,060 --> 00:24:47,420
+they've got
+
+553
+00:24:47,420 --> 00:24:48,360
+within a few days.
+
+554
+00:24:48,640 --> 00:24:49,400
+But they are stressing
+
+555
+00:24:49,400 --> 00:24:50,440
+they will not be rushed.
+
+556
+00:24:50,720 --> 00:24:51,420
+They want this case
+
+557
+00:24:51,420 --> 00:24:52,520
+to be as strong as possible.
+
+558
+00:24:53,480 --> 00:24:54,120
+Jonathan Head
+
+559
+00:24:54,120 --> 00:24:54,860
+reporting there
+
+560
+00:24:54,860 --> 00:24:55,400
+from Cebu
+
+561
+00:24:55,400 --> 00:24:56,440
+in the Philippines.
+
+562
+00:24:56,540 --> 00:24:57,340
+You're with BBC News.
+

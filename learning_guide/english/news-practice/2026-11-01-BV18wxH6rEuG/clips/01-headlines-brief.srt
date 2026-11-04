@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:08,520
+Live from London, this is BBC News.
+
+2
+00:00:09,280 --> 00:00:14,060
+The US approves the sale of 500 Patriot interceptor missiles to Ukraine
+
+3
+00:00:14,060 --> 00:00:18,800
+as hundreds are evacuated from the Russian-occupied Ukrainian city of Oleschke.
+
+4
+00:00:20,080 --> 00:00:24,420
+US tech shares fall for a second day as investors question the spending
+
+5
+00:00:24,420 --> 00:00:26,840
+on artificial intelligence infrastructure.
+
+6
+00:00:30,000 --> 00:00:37,080
+Protests in Poland as the president is in a bitter dispute for control of the judiciary.
+
+7
+00:00:38,340 --> 00:00:42,780
+The Prime Minister says he's open to the possibility of issuing a formal apology
+
+8
+00:00:42,780 --> 00:00:45,920
+for Britain's role in the transatlantic slave trade.
+
+9
+00:00:47,000 --> 00:00:50,180
+And after weeks of dramas in a castle in the Highlands,
+
+10
+00:00:50,180 --> 00:00:53,780
+the celebrity traitors reaches a nail-biting finale.
+

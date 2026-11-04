@@ -1,0 +1,116 @@
+1
+00:00:00,000 --> 00:00:06,460
+The world's largest cryptocurrency exchange, Binance, has frozen around $3 billion worth of assets
+
+2
+00:00:06,460 --> 00:00:08,060
+after a suspected hack.
+
+3
+00:00:08,480 --> 00:00:12,320
+The company says it was investigating reports of a potential security issue
+
+4
+00:00:12,320 --> 00:00:14,560
+and assured users that their funds were safe.
+
+5
+00:00:15,040 --> 00:00:18,360
+Analysts say this could be the biggest ever cryptocurrency heist.
+
+6
+00:00:18,660 --> 00:00:21,880
+Our Asia business reporter, Archna Shukla, has this update.
+
+7
+00:00:22,400 --> 00:00:26,280
+It's turning out to be one of the biggest cyber thefts that the world has seen.
+
+8
+00:00:26,280 --> 00:00:29,540
+$6.3 billion worth of digital assets impacted.
+
+9
+00:00:29,960 --> 00:00:34,480
+And it started somewhere as ordinary as an engineer's laptop.
+
+10
+00:00:35,000 --> 00:00:39,380
+You know, Binance, in its statement, has said that their initial checks seem to suggest
+
+11
+00:00:39,380 --> 00:00:44,340
+that it was this laptop that was compromised and possibly gave a way in to the hacker
+
+12
+00:00:44,340 --> 00:00:47,300
+to move some of the funds.
+
+13
+00:00:47,520 --> 00:00:49,360
+And $6.3 billion stolen.
+
+14
+00:00:49,360 --> 00:00:53,680
+But the company says they've frozen assets for half of that amount,
+
+15
+00:00:53,820 --> 00:01:00,500
+which means the hackers would not be able to move or use that fund as of now.
+
+16
+00:01:00,880 --> 00:01:08,180
+But this certainly raises a bit of question mark about, you know, the security of digital assets.
+
+17
+00:01:08,960 --> 00:01:12,800
+You know, and if it can happen to a large crypto exchange like Binance,
+
+18
+00:01:12,800 --> 00:01:19,560
+which has about 300 million registered users and about $160 billion worth of money.
+
+19
+00:01:19,940 --> 00:01:25,220
+You know, it does raise a question for people about the safety of other such platforms.
+
+20
+00:01:25,320 --> 00:01:29,880
+And that's the reason why you're seeing cryptocurrencies from Bitcoin to Ethereum
+
+21
+00:01:29,880 --> 00:01:32,120
+to all the others trading much lower.
+
+22
+00:01:32,240 --> 00:01:36,620
+They've fallen in trade today after the news of this hack came out.
+
+23
+00:01:36,940 --> 00:01:41,180
+While the company has not yet confirmed who could have been behind,
+
+24
+00:01:41,180 --> 00:01:45,180
+there are certain reports from, you know, labs like TRM Labs,
+
+25
+00:01:45,300 --> 00:01:46,860
+which are cybersecurity research firms,
+
+26
+00:01:47,140 --> 00:01:52,920
+saying that there could be links to an North Korea-based hacking group behind this.
+
+27
+00:01:53,100 --> 00:01:54,380
+Binance, we reached out to them.
+
+28
+00:01:54,620 --> 00:01:58,620
+They say they are still trying to investigate the identity of those behind it.
+
+29
+00:01:59,120 --> 00:02:00,460
+Arjuna Shukla reporting.
+

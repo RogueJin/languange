@@ -1,0 +1,227 @@
+<!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>The Valley Historian</title><style>:root{--bg:#fff;--fg:#222;--muted:#888;--accent:#07c;--card:#f6f6f6;--border:#e6e6e6;--green:#3d9b4f}@media (prefers-color-scheme:dark){:root{--bg:#14161a;--fg:#e8e8e8;--muted:#93a0ad;--accent:#5aa9ff;--card:#1e222b;--border:#2b313c;--green:#5cc46e}}*{box-sizing:border-box}body{font-family:-apple-system,system-ui;max-width:640px;margin:0 auto;padding:16px;line-height:1.65;background:var(--bg);color:var(--fg)}h1{font-size:1.25rem}h2{font-size:1.05rem;margin-top:2em}h3{font-size:.95rem;color:var(--accent);margin-bottom:.3em}.meta{color:var(--muted);font-size:.85rem}a{color:var(--accent)}audio{width:100%;margin:.4em 0}blockquote{border-left:3px solid var(--accent);margin:.5em 0;padding-left:.8em;color:var(--muted)}details{background:var(--card);border-radius:8px;padding:.6em .8em;margin:.5em 0}summary{font-weight:600;color:var(--accent)}ol,ul{padding-left:1.4em}li{margin:.3em 0}.ts{color:var(--muted);font-size:.8rem}label{display:block;margin:.25em 0}audio{height:38px}.audiorow{display:flex;align-items:center;gap:6px}.audiorow audio{flex:1;min-width:0;margin:.2em 0}.spd{flex:none;background:var(--card);border:1px solid var(--border);color:var(--fg);border-radius:6px;padding:.3em .45em;font-size:.78rem;min-width:3.2em}.speedbar{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:.5em 0;font-size:.85rem;color:var(--muted)}.speedbar button{background:var(--card);border:1px solid var(--border);color:var(--fg);border-radius:6px;padding:.25em .6em}.speedbar button.on{background:var(--accent);color:#fff;border-color:var(--accent)}.chhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;flex-wrap:wrap}.chhead h2{margin-bottom:.2em}.item{border-top:1px solid var(--border);padding:.45em 0}.item.done{border-left:3px solid var(--green);padding-left:.6em}.qtitle{margin:.2em 0}.item.done .qtitle{color:var(--green)}.item.done .qtitle::before{content:"✅ "}.item.done .qtitle{cursor:pointer}.item.done .qtitle::after{content:"▾";float:right;color:var(--muted);font-weight:400;font-size:.85em}.item.done:not(.open) .qtitle::after{content:"▸"}.item.done:not(.open)>*:not(.qtitle){display:none!important}.controls{display:flex;align-items:center;gap:.8em;margin-top:.3em;flex-wrap:wrap}.recbtn{font-size:.95rem;padding:.35em .9em;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}.recbtn.recording{background:#d33;border-color:#d33}.donebox{font-size:.75rem;color:var(--muted);opacity:.6}.result{margin-top:.4em;font-size:.9rem;background:var(--card);border-radius:8px;padding:.5em .7em;display:none}.result audio{height:30px;vertical-align:middle;max-width:60%}.align{margin:.4em 0;line-height:1.8}.align .sub{color:#e6a23c;border-bottom:2px wavy #e6a23c;cursor:help}.align .miss{color:#d33;text-decoration:line-through}.align .extra{color:var(--muted)}.note{color:#e6a23c;margin:.3em 0}.fb{margin-top:.4em;border-top:1px dashed var(--border);padding-top:.4em;white-space:pre-wrap}button.ghost{display:inline-block;background:none;border:1px solid var(--border);color:var(--fg);border-radius:8px;padding:.35em .7em;cursor:pointer;text-decoration:none}.item.playing{outline:2px solid var(--accent);border-radius:8px}ruby{cursor:pointer}ruby rt{visibility:hidden;font-size:.55em;color:var(--accent);font-weight:400;user-select:none}body.furi-on ruby rt, ruby.show rt{visibility:visible}.tabs{display:flex;gap:6px;overflow-x:auto;position:sticky;top:0;background:var(--bg);padding:.5em 0;z-index:5;scrollbar-width:none}.tab{flex:none;padding:.3em .7em;border-radius:14px;border:1px solid var(--border);background:var(--card);color:var(--fg);font-size:.85rem;cursor:pointer}.tab.on{background:var(--accent);color:#fff;border-color:var(--accent)}.item.more{display:none}.item.more.show{display:block}.morebtn{width:100%;margin:.6em 0;padding:.5em;background:var(--card);border:1px dashed var(--border);color:var(--muted);border-radius:8px;cursor:pointer}.attempts{display:inline-flex;gap:4px}.attempts span{border:1px solid var(--border);border-radius:6px;padding:.05em .45em;font-size:.75rem;color:var(--muted);min-width:1.6em;text-align:center}.attempts span.hit{border-color:var(--green);color:var(--green);font-weight:600}.dict{line-height:2.1;margin:.3em 0}.dict input{border:1px solid var(--border);background:var(--bg);color:var(--fg);border-radius:6px;padding:.15em .35em;font-size:.9rem;width:7.5em;text-align:center}.dict input.ok{border-color:var(--green);color:var(--green)}.dict input.bad{border-color:#d33;color:#d33}.dictmsg{font-size:.85rem;margin-left:.5em}.chips{display:flex;flex-wrap:wrap;gap:6px;margin:.4em 0}.chips span{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:.15em .6em;font-size:.82rem}.vtab{width:100%;border-collapse:collapse;font-size:.88rem;margin:.3em 0}.vtab td,.vtab th{border-bottom:1px solid var(--border);padding:.3em .4em;text-align:left;vertical-align:top}.vtab .zh{color:var(--muted)}.ordbtn{display:block;width:100%;text-align:left;background:var(--card);border:1px solid var(--border);color:var(--fg);border-radius:8px;padding:.5em .7em;margin:.3em 0;cursor:pointer;font-size:.9rem}.ordbtn.sel{opacity:.4}.ordmsg{font-size:.85rem;color:var(--muted)}.saybtn{background:none;border:none;cursor:pointer;font-size:.85rem;padding:0 .15em;vertical-align:middle}.chips .say{cursor:pointer}.chips .say:hover{border-color:var(--accent)}.step{font-size:.85rem;color:var(--accent);margin:.9em 0 .2em;font-weight:600}#topnav{position:sticky;top:0;background:var(--bg);z-index:6;display:flex;gap:6px;overflow-x:auto;padding:.4em 0;scrollbar-width:none}#topnav a{flex:none;font-size:.8rem;padding:.25em .65em;border-radius:12px;background:var(--card);border:1px solid var(--border);color:var(--fg);text-decoration:none}#topnav a.cur{background:var(--accent);color:#fff;border-color:var(--accent)}#sidenav{display:none}@media (min-width:1250px){#topnav{display:none}#sidenav{display:block;position:fixed;right:14px;top:56px;width:222px;max-height:85vh;overflow:auto;font-size:.85rem;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.5em;z-index:6}#sidenav a.navlink{display:block;color:var(--fg);text-decoration:none;padding:.3em .4em;border-radius:6px;font-weight:600}#sidenav a.navlink.cur{background:var(--card);color:var(--accent)}#sidenav .navp{color:var(--muted);font-size:.72rem;float:right;font-weight:400}#sidenav .navsub{display:flex;flex-wrap:wrap;gap:4px;padding:0 .4em .3em}#sidenav .navsub a{font-size:.72rem;color:var(--muted);text-decoration:none;padding:.05em .35em;border:1px solid var(--border);border-radius:8px}#sidenav .navsub a:hover{color:var(--accent);border-color:var(--accent)}}.target{background:var(--card);border-radius:10px;padding:.7em .9em;margin:.6em 0}@media (min-width:768px){body{max-width:880px;font-size:1.05rem}h1{font-size:1.5rem}}@media (min-width:1250px){body{max-width:720px}}</style></head><body><h1>📖 The Valley Historian</h1><p class=meta>原著跟读 · 2 chapters · 7 段 · <a href="/">← 首页</a></p><div class=speedbar>速度: <button data-s="0.5">0.5x</button><button data-s="0.75">0.75x</button><button data-s="1" class=on>1x</button><button data-s="1.25">1.25x</button></div><p><a id=continue class=ghost style="display:none" href="#">继续上次 →</a></p><div class=tabs><button class=tab data-ch="1" onclick="showCh(1)">Chapter One:…</button><button class=tab data-ch="2" onclick="showCh(2)">Chapter Two:…</button></div><div class=chapter id="ch1" data-ch="1" style="display:none"><div class=chhead><h2>Chapter One: The Old House <span class=meta>(4 段)</span></h2><button class=ghost onclick='playChapter(this, ["chapteronetheoldhouse-1","chapteronetheoldhouse-2","chapteronetheoldhouse-3","chapteronetheoldhouse-4"])'>▶ 连续播放本章</button></div><div class="item" id="chapteronetheoldhouse-1"><div class=audiorow><audio controls preload=none src="audio/01/001.mp3"></audio><button class=spd>1x</button></div><details><summary>显示原文</summary><p>The old house stood at the end of a quiet lane, its windows dark and its garden wild with ivy.</p></details><button class="ghost anabtn" data-item="chapteronetheoldhouse-1" type=button>🔍 单词·语法</button><div class=result id="ana-chapteronetheoldhouse-1"></div><div class=controls><button class=recbtn data-item="chapteronetheoldhouse-1" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="chapteronetheoldhouse-1"> done</label></div><div class=result id="r-chapteronetheoldhouse-1"></div></div><div class="item" id="chapteronetheoldhouse-2"><div class=audiorow><audio controls preload=none src="audio/01/002.mp3"></audio><button class=spd>1x</button></div><details><summary>显示原文</summary><p>Dr. Warren had lived there for forty years, and the villagers said he knew more about the valley than anyone alive. Every morning he walked to the gate, collected his newspaper, and waved at the postman.</p></details><button class="ghost anabtn" data-item="chapteronetheoldhouse-2" type=button>🔍 单词·语法</button><div class=result id="ana-chapteronetheoldhouse-2"></div><div class=controls><button class=recbtn data-item="chapteronetheoldhouse-2" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="chapteronetheoldhouse-2"> done</label></div><div class=result id="r-chapteronetheoldhouse-2"></div></div><div class="item" id="chapteronetheoldhouse-3"><div class=audiorow><audio controls preload=none src="audio/01/003.mp3"></audio><button class=spd>1x</button></div><details><summary>显示原文</summary><p>It was a small ritual, but it gave the day its shape. One October evening, a stranger knocked on his door. She was young, perhaps thirty, and carried a leather notebook. &quot;Are you Dr. Warren? &quot; she asked.</p></details><button class="ghost anabtn" data-item="chapteronetheoldhouse-3" type=button>🔍 单词·语法</button><div class=result id="ana-chapteronetheoldhouse-3"></div><div class=controls><button class=recbtn data-item="chapteronetheoldhouse-3" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="chapteronetheoldhouse-3"> done</label></div><div class=result id="r-chapteronetheoldhouse-3"></div></div><div class="item" id="chapteronetheoldhouse-4"><div class=audiorow><audio controls preload=none src="audio/01/004.mp3"></audio><button class=spd>1x</button></div><details><summary>显示原文</summary><p>&quot;I am writing a history of the valley, and everyone tells me I must speak with you. &quot; He studied her for a moment, then opened the door wider. &quot;Come in,&quot; he said. &quot;History is best discussed over tea. &quot;</p></details><button class="ghost anabtn" data-item="chapteronetheoldhouse-4" type=button>🔍 单词·语法</button><div class=result id="ana-chapteronetheoldhouse-4"></div><div class=controls><button class=recbtn data-item="chapteronetheoldhouse-4" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="chapteronetheoldhouse-4"> done</label></div><div class=result id="r-chapteronetheoldhouse-4"></div></div><div class="target bookex"><h3>📝 Chapter Practice (do these after reading)</h3><p><b>Key Vocabulary</b></p><table class=vtab><tr><th>Word</th><th>POS</th><th>Meaning</th></tr><tr><td><b>wild</b> <button class=saybtn data-say="wild" title="🔊">🔊</button><br><span class=meta>The garden had been wild for years, with brambles choking the flower beds.</span> <button class=saybtn data-say="The garden had been wild for years, with brambles choking the flower beds." title="🔊">🔊</button></td><td>adj</td><td class=zh>杂草丛生的，荒芜的</td></tr><tr><td><b>ritual</b> <button class=saybtn data-say="ritual" title="🔊">🔊</button><br><span class=meta>His morning coffee ritual was the only thing that kept him sane during the busy week.</span> <button class=saybtn data-say="His morning coffee ritual was the only thing that kept him sane during the busy week." title="🔊">🔊</button></td><td>n</td><td class=zh>惯例，固定程序</td></tr><tr><td><b>shape</b> <button class=saybtn data-say="shape" title="🔊">🔊</button><br><span class=meta>Her early experiences in the army shaped her disciplined approach to life.</span> <button class=saybtn data-say="Her early experiences in the army shaped her disciplined approach to life." title="🔊">🔊</button></td><td>v</td><td class=zh>塑造，决定...的形态</td></tr><tr><td><b>studied</b> <button class=saybtn data-say="studied" title="🔊">🔊</button><br><span class=meta>He studied the map carefully before deciding which route to take.</span> <button class=saybtn data-say="He studied the map carefully before deciding which route to take." title="🔊">🔊</button></td><td>v</td><td class=zh>仔细打量，审视</td></tr></table><p><b>Grammar Patterns</b></p><p style="margin:.3em 0"><b>Participle Clause (Present)</b> <button class=saybtn data-say="Participle Clause (Present)" title="🔊">🔊</button> — <span class=zh>使用现在分词短语作状语，表示伴随状态或原因，主语需与主句一致</span><br><span class=meta>Walking down the street, she noticed a familiar face in the crowd.</span> <button class=saybtn data-say="Walking down the street, she noticed a familiar face in the crowd." title="🔊">🔊</button></p><p style="margin:.3em 0"><b>Passive Voice (Be + Past Participle)</b> <button class=saybtn data-say="Passive Voice (Be + Past Participle)" title="🔊">🔊</button> — <span class=zh>被动语态，强调动作的承受者而非执行者</span><br><span class=meta>The new bridge was completed ahead of schedule.</span> <button class=saybtn data-say="The new bridge was completed ahead of schedule." title="🔊">🔊</button></p><p style="margin:.3em 0"><b>Superlative with 'best'</b> <button class=saybtn data-say="Superlative with 'best'" title="🔊">🔊</button> — <span class=zh>最高级用法，表示在特定范围内程度最高</span><br><span class=meta>This is the best cake I have ever tasted.</span> <button class=saybtn data-say="This is the best cake I have ever tasted." title="🔊">🔊</button></p></div><div class=item id="ch1-vocab-0"><p class=qtitle>✏️ Use <b>wild</b> in a sentence about this chapter's story <button class=saybtn data-say="wild" title="🔊">🔊</button> <span class=meta>(杂草丛生的，荒芜的)</span></p><div class=controls><button class=recbtn data-item="ch1-vocab-0" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch1-vocab-0"> done</label></div><div class=result id="r-ch1-vocab-0"></div></div><div class=item id="ch1-vocab-1"><p class=qtitle>✏️ Use <b>ritual</b> in a sentence about this chapter's story <button class=saybtn data-say="ritual" title="🔊">🔊</button> <span class=meta>(惯例，固定程序)</span></p><div class=controls><button class=recbtn data-item="ch1-vocab-1" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch1-vocab-1"> done</label></div><div class=result id="r-ch1-vocab-1"></div></div><div class=item id="ch1-vocab-2"><p class=qtitle>✏️ Use <b>shape</b> in a sentence about this chapter's story <button class=saybtn data-say="shape" title="🔊">🔊</button> <span class=meta>(塑造，决定...的形态)</span></p><div class=controls><button class=recbtn data-item="ch1-vocab-2" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch1-vocab-2"> done</label></div><div class=result id="r-ch1-vocab-2"></div></div><div class=item id="ch1-vocab-3"><p class=qtitle>✏️ Use <b>studied</b> in a sentence about this chapter's story <button class=saybtn data-say="studied" title="🔊">🔊</button> <span class=meta>(仔细打量，审视)</span></p><div class=controls><button class=recbtn data-item="ch1-vocab-3" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch1-vocab-3"> done</label></div><div class=result id="r-ch1-vocab-3"></div></div><div class=item id="ch1-grammar-0"><p class=qtitle>✏️ Make a sentence with the pattern <b>Participle Clause (Present)</b> <span class=meta>(使用现在分词短语作状语，表示伴随状态或原因，主语需与主句一致)</span></p><div class=controls><button class=recbtn data-item="ch1-grammar-0" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch1-grammar-0"> done</label></div><div class=result id="r-ch1-grammar-0"></div></div><div class=item id="ch1-grammar-1"><p class=qtitle>✏️ Make a sentence with the pattern <b>Passive Voice (Be + Past Participle)</b> <span class=meta>(被动语态，强调动作的承受者而非执行者)</span></p><div class=controls><button class=recbtn data-item="ch1-grammar-1" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch1-grammar-1"> done</label></div><div class=result id="r-ch1-grammar-1"></div></div><div class=item id="ch1-grammar-2"><p class=qtitle>✏️ Make a sentence with the pattern <b>Superlative with 'best'</b> <span class=meta>(最高级用法，表示在特定范围内程度最高)</span></p><div class=controls><button class=recbtn data-item="ch1-grammar-2" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch1-grammar-2"> done</label></div><div class=result id="r-ch1-grammar-2"></div></div><div class=item id="ch1-retell"><h3 class=qtitle>📖 Retell the Chapter in Your Own Words</h3><p>Retell this chapter's story (outline available — try to use the target words):</p><details><summary>Story outline (reference)</summary><p>Dr. Warren, a long-time resident known for his knowledge of the valley, is visited by a young historian seeking his insights. After a brief assessment of the stranger, he welcomes her inside to discuss history over tea.</p></details><div class=chips><span class=say data-say="old house">old house</span><span class=say data-say="Dr. Warren">Dr. Warren</span><span class=say data-say="stranger">stranger</span><span class=say data-say="history">history</span><span class=say data-say="valley">valley</span><span class=say data-say="tea">tea</span></div><div class=controls><button class=recbtn data-item="ch1-retell" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch1-retell"> done</label></div><div class=result id="r-ch1-retell"></div></div></div><div class=chapter id="ch2" data-ch="2" style="display:none"><div class=chhead><h2>Chapter Two: The Interview <span class=meta>(3 段)</span></h2></div><div class="item" id="chaptertwotheinterview-1"><details><summary>显示原文</summary><p>They sat in the study, surrounded by shelves of faded maps and journals. The stranger opened her notebook and began with simple questions. When was the mill built? Who owned the northern fields before the war?</p></details><button class="ghost anabtn" data-item="chaptertwotheinterview-1" type=button>🔍 单词·语法</button><div class=result id="ana-chaptertwotheinterview-1"></div><div class=controls><label class=donebox><input class=donebox-input type=checkbox data-item="chaptertwotheinterview-1"> done</label></div><div class=result id="r-chaptertwotheinterview-1"></div></div><div class="item" id="chaptertwotheinterview-2"><details><summary>显示原文</summary><p>Dr. Warren answered slowly, precisely, and occasionally corrected her dates with a gentle smile. As the fire burned low, she asked her final question. &quot;What is the most important thing you have learned in this valley?</p></details><button class="ghost anabtn" data-item="chaptertwotheinterview-2" type=button>🔍 单词·语法</button><div class=result id="ana-chaptertwotheinterview-2"></div><div class=controls><label class=donebox><input class=donebox-input type=checkbox data-item="chaptertwotheinterview-2"> done</label></div><div class=result id="r-chaptertwotheinterview-2"></div></div><div class="item" id="chaptertwotheinterview-3"><details><summary>显示原文</summary><p>&quot; The old man was quiet for a long time. &quot;That people leave,&quot; he said at last, &quot;but the land remembers them. Every wall, every path, every tree was put here by someone who hoped to stay. &quot;</p></details><button class="ghost anabtn" data-item="chaptertwotheinterview-3" type=button>🔍 单词·语法</button><div class=result id="ana-chaptertwotheinterview-3"></div><div class=controls><label class=donebox><input class=donebox-input type=checkbox data-item="chaptertwotheinterview-3"> done</label></div><div class=result id="r-chaptertwotheinterview-3"></div></div><div class="target bookex"><h3>📝 Chapter Practice (do these after reading)</h3><p><b>Key Vocabulary</b></p><table class=vtab><tr><th>Word</th><th>POS</th><th>Meaning</th></tr><tr><td><b>precisely</b> <button class=saybtn data-say="precisely" title="🔊">🔊</button><br><span class=meta>The architect precisely measured the dimensions before cutting the wood.</span> <button class=saybtn data-say="The architect precisely measured the dimensions before cutting the wood." title="🔊">🔊</button></td><td>adv</td><td class=zh>精确地，严谨地</td></tr><tr><td><b>faded</b> <button class=saybtn data-say="faded" title="🔊">🔊</button><br><span class=meta>The faded photograph revealed a glimpse of their childhood home.</span> <button class=saybtn data-say="The faded photograph revealed a glimpse of their childhood home." title="🔊">🔊</button></td><td>adj</td><td class=zh>褪色的，逐渐减弱的</td></tr><tr><td><b>surrounded by</b> <button class=saybtn data-say="surrounded by" title="🔊">🔊</button><br><span class=meta>The ancient castle was surrounded by a deep moat and dense forest.</span> <button class=saybtn data-say="The ancient castle was surrounded by a deep moat and dense forest." title="🔊">🔊</button></td><td>phrase</td><td class=zh>被……包围</td></tr><tr><td><b>hoped to stay</b> <button class=saybtn data-say="hoped to stay" title="🔊">🔊</button><br><span class=meta>Most pioneers hoped to stay in the new territory despite the harsh winter.</span> <button class=saybtn data-say="Most pioneers hoped to stay in the new territory despite the harsh winter." title="🔊">🔊</button></td><td>phrase</td><td class=zh>希望留下来（定居）</td></tr></table><p><b>Grammar Patterns</b></p><p style="margin:.3em 0"><b>Participle Clause (Present)</b> <button class=saybtn data-say="Participle Clause (Present)" title="🔊">🔊</button> — <span class=zh>使用现在分词短语作状语，表示伴随状态或主动关系</span><br><span class=meta>Walking through the park, she noticed the vibrant colors of autumn leaves.</span> <button class=saybtn data-say="Walking through the park, she noticed the vibrant colors of autumn leaves." title="🔊">🔊</button></p><p style="margin:.3em 0"><b>Direct Speech with Reporting Clause</b> <button class=saybtn data-say="Direct Speech with Reporting Clause" title="🔊">🔊</button> — <span class=zh>直接引语中插入报道分句，用于引出人物对话</span><br><span class=meta>&quot;I will be there,&quot; he promised, closing the door behind him.</span> <button class=saybtn data-say="&quot;I will be there,&quot; he promised, closing the door behind him." title="🔊">🔊</button></p></div><div class=item id="ch2-vocab-0"><p class=qtitle>✏️ Use <b>precisely</b> in a sentence about this chapter's story <button class=saybtn data-say="precisely" title="🔊">🔊</button> <span class=meta>(精确地，严谨地)</span></p><div class=controls><button class=recbtn data-item="ch2-vocab-0" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch2-vocab-0"> done</label></div><div class=result id="r-ch2-vocab-0"></div></div><div class=item id="ch2-vocab-1"><p class=qtitle>✏️ Use <b>faded</b> in a sentence about this chapter's story <button class=saybtn data-say="faded" title="🔊">🔊</button> <span class=meta>(褪色的，逐渐减弱的)</span></p><div class=controls><button class=recbtn data-item="ch2-vocab-1" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch2-vocab-1"> done</label></div><div class=result id="r-ch2-vocab-1"></div></div><div class=item id="ch2-vocab-2"><p class=qtitle>✏️ Use <b>surrounded by</b> in a sentence about this chapter's story <button class=saybtn data-say="surrounded by" title="🔊">🔊</button> <span class=meta>(被……包围)</span></p><div class=controls><button class=recbtn data-item="ch2-vocab-2" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch2-vocab-2"> done</label></div><div class=result id="r-ch2-vocab-2"></div></div><div class=item id="ch2-vocab-3"><p class=qtitle>✏️ Use <b>hoped to stay</b> in a sentence about this chapter's story <button class=saybtn data-say="hoped to stay" title="🔊">🔊</button> <span class=meta>(希望留下来（定居）)</span></p><div class=controls><button class=recbtn data-item="ch2-vocab-3" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch2-vocab-3"> done</label></div><div class=result id="r-ch2-vocab-3"></div></div><div class=item id="ch2-grammar-0"><p class=qtitle>✏️ Make a sentence with the pattern <b>Participle Clause (Present)</b> <span class=meta>(使用现在分词短语作状语，表示伴随状态或主动关系)</span></p><div class=controls><button class=recbtn data-item="ch2-grammar-0" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch2-grammar-0"> done</label></div><div class=result id="r-ch2-grammar-0"></div></div><div class=item id="ch2-grammar-1"><p class=qtitle>✏️ Make a sentence with the pattern <b>Direct Speech with Reporting Clause</b> <span class=meta>(直接引语中插入报道分句，用于引出人物对话)</span></p><div class=controls><button class=recbtn data-item="ch2-grammar-1" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch2-grammar-1"> done</label></div><div class=result id="r-ch2-grammar-1"></div></div><div class=item id="ch2-retell"><h3 class=qtitle>📖 Retell the Chapter in Your Own Words</h3><p>Retell this chapter's story (outline available — try to use the target words):</p><details><summary>Story outline (reference)</summary><p>During an interview in a study filled with historical maps, the stranger asks Dr. Warren about the valley's past. After answering specific questions about the mill and fields, the old man reflects that while people may leave, the land retains the memory of those who once tried to settle there.</p></details><div class=chips><span class=say data-say="study">study</span><span class=say data-say="interview">interview</span><span class=say data-say="mill">mill</span><span class=say data-say="valley">valley</span><span class=say data-say="land">land</span><span class=say data-say="remembers">remembers</span></div><div class=controls><button class=recbtn data-item="ch2-retell" >🎙 Record</button><label class=donebox><input class=donebox-input type=checkbox data-item="ch2-retell"> done</label></div><div class=result id="r-ch2-retell"></div></div></div><script>window.__MATERIAL="book-shadowing/the-valley-historian";</script><script>
+const M = window.__MATERIAL;
+let mediaRecorder = null, chunks = [], curBtn = null;
+function escHtml(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+// --- tap-to-pronounce (vocab words, examples, phrase chips) ---
+let sayAudio=null;
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.say,.saybtn'); if(!b) return;
+  const text=b.dataset.say; if(!text) return;
+  e.preventDefault();
+  if(!sayAudio) sayAudio=new Audio();
+  sayAudio.src='/api/tts?text='+encodeURIComponent(text);
+  sayAudio.playbackRate=parseFloat(localStorage.getItem('nd_rate')||'1');
+  sayAudio.play().catch(()=>{});
+});
+function renderResult(j){
+  let h = '<div><b>Score: '+j.score+'</b>/100';
+  if(j.recording_url) h += ' <audio controls preload=none src="'+j.recording_url+'" title="回放我的录音"></audio>';
+  h += '</div>';
+  if(j.alignment && j.alignment.length){
+    h += '<div class=align>' + j.alignment.map(a=>{
+      if(a.op==='match') return escHtml(a.r);
+      if(a.op==='sub') return '<span class=sub title="你说: '+escHtml(a.h||'')+'">'+escHtml(a.r)+'</span>';
+      if(a.op==='miss') return '<span class=miss>'+escHtml(a.r)+'</span>';
+      return '<span class=extra>'+escHtml(a.h||'')+'</span>';
+    }).join(' ') + '</div>';
+  } else if(j.transcript) {
+    h += '<div>Heard: '+escHtml(j.transcript)+'</div>';
+  }
+  if(j.missed && j.missed.length) h += '<div>漏读: '+escHtml(j.missed.join(', '))+'</div>';
+  if(j.keywords_missing && j.keywords_missing.length) h += '<div>Missing keywords: '+escHtml(j.keywords_missing.join(', '))+'</div>';
+  if(j.near_misses && j.near_misses.length) h += '<div class=note>⚠️ 接近但不对（不算用上）: '+escHtml(j.near_misses.join('; '))+'</div>';
+  if(j.targets_unused && j.targets_unused.length) h += '<div>没用上的目标语言: '+escHtml(j.targets_unused.join(', '))+'</div>';
+  if(j.note) h += '<div class=note>'+escHtml(j.note)+'</div>';
+  if(j.feedback) h += '<div class=fb>'+escHtml(j.feedback)+'</div>';
+  return h;
+}
+function fillAttempt(item, j){
+  const at=document.getElementById('at-'+item); if(!at) return;
+  const slot=[...at.children].find(s=>!s.classList.contains('hit'));
+  if(!slot) return;
+  slot.textContent=j.score; slot.classList.add('hit');
+}
+function fillAttempts(item, attempts){
+  const at=document.getElementById('at-'+item); if(!at||!attempts) return;
+  const slots=[...at.children];
+  attempts.slice(0,slots.length).forEach((a,i)=>{
+    if(a && a.score!=null){ slots[i].textContent=a.score; slots[i].classList.add('hit'); }
+  });
+}
+async function toggleRecord(btn){
+  if(mediaRecorder && mediaRecorder.state==='recording'){ mediaRecorder.stop(); return; }
+  const item = btn.dataset.item;
+  try{
+    const stream = await navigator.mediaDevices.getUserMedia({audio:true});
+    chunks = [];
+    mediaRecorder = new MediaRecorder(stream);
+    curBtn = btn;
+    mediaRecorder.ondataavailable = e => chunks.push(e.data);
+    mediaRecorder.onstop = async () => {
+      stream.getTracks().forEach(t=>t.stop());
+      btn.classList.remove('recording'); btn.textContent = btn.dataset.label || '🎙 Record';
+      const blob = new Blob(chunks, {type: mediaRecorder.mimeType || 'audio/mp4'});
+      const r = document.getElementById('r-'+item);
+      if(blob.size < 1000){
+        r.style.display='block';
+        r.textContent='录音是空的，没有上传。请重试：确认麦克风没被别的应用占用，开始录音后说 2 秒以上再点 Stop。';
+        return;
+      }
+      const fd = new FormData();
+      fd.append('material', M); fd.append('item', item);
+      if(btn.dataset.question){ fd.append('question', btn.dataset.question); fd.append('round', btn.dataset.round||'2'); }
+      fd.append('file', blob, 'answer.m4a');
+      r.style.display='block'; r.textContent='Scoring...';
+      try{
+        const resp = await fetch('/api/answer', {method:'POST', body:fd});
+        const j = await resp.json();
+        if(j.error){ r.textContent = 'Error: '+j.error; }
+        else{
+          r.innerHTML = renderResult(j);
+          fillAttempt(item, j);
+          markDone(item, true);
+          document.dispatchEvent(new CustomEvent('nd:answered',{detail:{item:item,resp:j}}));
+        }
+      }catch(e){ r.textContent = 'Upload failed: '+e; }
+    };
+    mediaRecorder.start();
+    btn.classList.add('recording'); btn.textContent='⏹ Stop';
+  }catch(e){ alert('Microphone unavailable: '+e.message+' (mic needs HTTPS — open the https:// address)'); }
+}
+async function markDone(item, done){
+  document.querySelectorAll('.donebox input[data-item="'+item+'"]').forEach(b=>b.checked=done);
+  const el=document.getElementById(item);
+  if(el){ el.classList.toggle('done', done); el.classList.toggle('open', done); }
+  window.ndUpdate && window.ndUpdate();
+  try{ await fetch('/api/progress', {method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({material:M, item, done})}); }catch(e){}
+}
+// Done items stay collapsed on load; tap the title to expand/collapse.
+document.addEventListener('click', e=>{
+  const t = e.target.closest('.qtitle'); if(!t) return;
+  const item = t.parentElement;
+  if(!item || !item.classList.contains('item') || !item.classList.contains('done')) return;
+  if(e.target.closest('.say,.saybtn,a,input,button,audio')) return;
+  item.classList.toggle('open');
+});
+async function loadProgress(){
+  try{
+    const j = await (await fetch('/api/progress?material='+encodeURIComponent(M))).json();
+    (j.done||[]).forEach(id=>{
+      document.querySelectorAll('.donebox input[data-item="'+id+'"]').forEach(b=>b.checked=true);
+      document.getElementById(id)?.classList.add('done');
+    });
+    // Restore the latest score/playback/feedback for each answered item.
+    try{
+      const rec = await (await fetch('/api/records?material='+encodeURIComponent(M))).json();
+      Object.entries(rec.records||{}).forEach(([id, r])=>{
+        const el = document.getElementById('r-'+id);
+        if(el && r.score != null){ el.style.display='block'; el.innerHTML = renderResult(r); }
+        fillAttempts(id, r.attempts);
+      });
+    }catch(e){}
+    const next = [...document.querySelectorAll('.item')].find(el=>!el.classList.contains('done'));
+    const c = document.getElementById('continue');
+    if(next && c){
+      c.onclick = (e)=>{
+        e.preventDefault();
+        const ch = next.closest('.chapter');
+        if(ch && window.showCh) showCh(ch.dataset.ch, false);
+        next.scrollIntoView({block:'center'});
+      };
+      c.style.display='inline-block';
+    }
+    window.ndUpdate && window.ndUpdate();
+  }catch(e){}
+}
+document.addEventListener('click', e=>{ if(e.target.classList && e.target.classList.contains('recbtn')) toggleRecord(e.target); });
+document.addEventListener('change', e=>{ if(e.target.classList && e.target.classList.contains('donebox-input')) markDone(e.target.dataset.item, e.target.checked); });
+loadProgress();
+</script><script>
+let pq = [], pi = 0, pBtn = null, pAudio = null;
+function playChapter(btn, ids){
+  if(pBtn === btn && pAudio){
+    pAudio.pause(); pAudio = null; btn.textContent = '▶ 连续播放本章'; pBtn = null;
+    document.querySelectorAll('.item.playing').forEach(e=>e.classList.remove('playing'));
+    return;
+  }
+  if(pAudio){ pAudio.pause(); document.querySelectorAll('.item.playing').forEach(e=>e.classList.remove('playing')); if(pBtn) pBtn.textContent = '▶ 连续播放本章'; }
+  pq = ids; pi = 0; pBtn = btn; btn.textContent = '⏹ 停止播放';
+  playNext();
+}
+function playNext(){
+  if(pi >= pq.length){ if(pBtn) pBtn.textContent = '▶ 连续播放本章'; pBtn = null; pAudio = null;
+    document.querySelectorAll('.item.playing').forEach(e=>e.classList.remove('playing')); return; }
+  const el = document.getElementById(pq[pi]);
+  document.querySelectorAll('.item.playing').forEach(e=>e.classList.remove('playing'));
+  el.classList.add('playing');
+  el.scrollIntoView({block:'center', behavior:'smooth'});
+  const a = el.querySelector('audio');
+  if(!a){ pi++; playNext(); return; }
+  pAudio = a;
+  a.onended = () => { pi++; playNext(); };
+  a.currentTime = 0;
+  a.play().catch(() => { pi++; playNext(); });
+}
+</script><script>
+const RATES=[1,0.75,0.5,1.25];
+function setAllRate(r){
+  document.querySelectorAll('audio').forEach(a=>a.playbackRate=r);
+  document.querySelectorAll('.speedbar button').forEach(b=>b.classList.toggle('on',parseFloat(b.dataset.s)===r));
+  document.querySelectorAll('.spd').forEach(b=>b.textContent=r+'x');
+  localStorage.setItem('nd_rate',String(r));
+}
+document.querySelectorAll('.speedbar button').forEach(b=>b.onclick=()=>setAllRate(parseFloat(b.dataset.s)));
+document.querySelectorAll('.spd').forEach(b=>{
+  b.onclick=()=>{
+    const a=b.parentElement.querySelector('audio'); if(!a) return;
+    const i=(RATES.indexOf(a.playbackRate)+1)%RATES.length;
+    a.playbackRate=RATES[i]; b.textContent=RATES[i]+'x';
+  };
+});
+const savedRate=parseFloat(localStorage.getItem('nd_rate')||'1');
+if(savedRate!==1) setAllRate(savedRate);
+</script><script>
+document.addEventListener('click', async e=>{
+  const btn=e.target.closest('.anabtn'); if(!btn) return;
+  const id=btn.dataset.item;
+  const box=document.getElementById('ana-'+id);
+  if(box.style.display==='block'){ box.style.display='none'; return; }
+  box.style.display='block'; box.textContent='分析中（首次约几秒，之后有缓存）...';
+  try{
+    const j=await(await fetch('/api/book/analyze?material='+encodeURIComponent(M)+'&item='+encodeURIComponent(id))).json();
+    if(j.error){ box.textContent='分析失败: '+j.error; return; }
+    let h='';
+    if(j.vocab&&j.vocab.length){
+      h+='<table class=vtab><tr><th>单词</th><th>读音</th><th>词性</th><th>意思</th></tr>'+
+        j.vocab.map(v=>'<tr><td><b>'+escHtml(v.word||'')+'</b> <button class=saybtn data-say="'+escHtml(v.word||'')+'" title="🔊">🔊</button></td><td>'+escHtml(v.reading||'')+'</td><td>'+escHtml(v.pos||'')+'</td><td class=zh>'+escHtml(v.zh||'')+'</td></tr>').join('')+'</table>';
+    }
+    if(j.grammar&&j.grammar.length){
+      h+='<p><b>语法</b></p>'+j.grammar.map(g=>'<p style="margin:.3em 0">・<b>'+escHtml(g.pattern||'')+'</b> — <span class=zh>'+escHtml(g.zh||'')+'</span>'+(g.example?'<br><span class=meta>'+escHtml(g.example)+'</span>':'')+'</p>').join('');
+    }
+    box.innerHTML=h||'这段没有可分析的重点';
+  }catch(err){ box.textContent='分析失败: '+err; }
+});
+function showCh(n, scrollTop){  document.querySelectorAll('.chapter').forEach(c=>c.style.display='none');
+  const ch = document.getElementById('ch'+n);
+  if(!ch) return;
+  ch.style.display = 'block';
+  document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on', t.dataset.ch === String(n)));
+  const tab = document.querySelector('.tab[data-ch="'+n+'"]');
+  if(tab) tab.scrollIntoView({inline:'center', block:'nearest'});
+  if(scrollTop !== false) window.scrollTo({top:0});
+  history.replaceState(null, '', '#ch'+n);
+}
+document.querySelectorAll('.morebtn').forEach(b => b.onclick = () => {
+  const ch = b.closest('.chapter');
+  const hidden = [...ch.querySelectorAll('.item.more:not(.show)')];
+  hidden.slice(0, 20).forEach(e => e.classList.add('show'));
+  const left = ch.querySelectorAll('.item.more:not(.show)').length;
+  if(left > 0){ b.textContent = '显示更多（还有 ' + left + ' 段）'; }
+  else { b.textContent = '全部显示完毕'; b.disabled = true; }
+});
+(function(){
+  const m = location.hash.match(/ch(\d+)/);
+  showCh(m ? +m[1] : 1, false);
+})();
+</script></body></html>

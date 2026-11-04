@@ -1,0 +1,216 @@
+1
+00:00:00,000 --> 00:00:00,020
+referendum on the party in power and republicans are now in power and that includes donald trump
+
+2
+00:00:00,020 --> 00:00:05,060
+great to talk to you malik abdul thank you so much for joining us uh quickly time to show you the bbc
+
+3
+00:00:05,060 --> 00:00:09,540
+live page which we've got up and running we're covering all of the twists and turns when it comes to
+
+4
+00:00:09,540 --> 00:00:19,780
+these us midterms around the world and across the uk this is bbc news both ukraine and russia say their
+
+5
+00:00:19,780 --> 00:00:26,580
+emergency alert apps have been hit by cyber attacks late on sunday ukraine warning that its air alert
+
+6
+00:00:26,580 --> 00:00:32,580
+app appeared to have been compromised after citizens received false notifications about a radiological
+
+7
+00:00:32,580 --> 00:00:39,380
+threat and other attacks ukraine center for strategic communications blamed russia for the hack and
+
+8
+00:00:39,380 --> 00:00:45,220
+in a post on its x account it showed some of the alerts asking residents to disregard any strange
+
+9
+00:00:45,220 --> 00:00:51,140
+messages they might see in the app as well as warnings of a radiological threat the false notifications
+
+10
+00:00:51,140 --> 00:00:56,580
+warned of a chemical attack and even possible street fighting in kiev you know this morning
+
+11
+00:00:56,580 --> 00:01:02,660
+russia's ministry of emergency situation said its mobile app had been subjected to what it called a
+
+12
+00:01:02,660 --> 00:01:08,580
+massive cyber attack it said this had resulted in the distribution of fake information to the public
+
+13
+00:01:08,580 --> 00:01:13,460
+let's take you straight to our ukraine correspondent dan johnson who joins us from kiev and with me here
+
+14
+00:01:13,460 --> 00:01:19,140
+in the studio is our cyber correspondent joe tidy but first to you dan what was that like for people
+
+15
+00:01:19,140 --> 00:01:27,300
+to receive those messages in the night yeah it was certainly unnerving when the first of these fake
+
+16
+00:01:27,300 --> 00:01:33,380
+warnings came through just before 11 pm last night for those who were still awake anyway or who were woken by
+
+17
+00:01:33,380 --> 00:01:38,660
+these notifications on their phone it's an app that many people use and there are different variants of
+
+18
+00:01:38,660 --> 00:01:44,020
+it all based on the same data so whichever app people have if they do indeed have it they will have got
+
+19
+00:01:44,020 --> 00:01:50,180
+these warnings starting with incoming ballistic missiles and drones the sort of warnings that they
+
+20
+00:01:50,180 --> 00:01:57,300
+get repeatedly here but then they were followed by warnings of a nuclear threat chemical attack combat in
+
+21
+00:01:57,300 --> 00:02:03,860
+the streets and artillery shelling which are all unusual warnings to have received and i think although
+
+22
+00:02:03,860 --> 00:02:10,820
+that did unnerve people at first the fact that so many of those warnings of such extreme danger all came
+
+23
+00:02:10,820 --> 00:02:16,180
+through in the space of just five or ten minutes i think indicated to lots of people that this was
+
+24
+00:02:16,180 --> 00:02:22,580
+down to some sort of glitch or technical problem in the app even if they hadn't realized it was the result of
+
+25
+00:02:22,580 --> 00:02:27,940
+hacking so i think although this did cause some concern it did not lead to widespread panic because
+
+26
+00:02:27,940 --> 00:02:31,780
+it was quite quickly apparent to people that something wasn't quite right with this i've been
+
+27
+00:02:31,780 --> 00:02:36,500
+speaking to ukrainians this morning who said yeah you see the word nuclear you're very fearful but then
+
+28
+00:02:36,500 --> 00:02:41,860
+you see something like combat in the streets and it doesn't quite add up especially not in combination
+
+29
+00:02:41,860 --> 00:02:47,380
+with it all coming together the air force also issued a statement very quickly within 15 minutes of this
+
+30
+00:02:47,380 --> 00:02:52,180
+starting saying that the app had been compromised and that there was indeed no radiation
+
+31
+00:02:52,180 --> 00:02:57,380
+threat and that people did not need to panic so officials were pretty quick to try to reassure
+
+32
+00:02:57,380 --> 00:03:02,420
+people but they have now got the challenge of ensuring that that app is secure so that people
+
+33
+00:03:02,420 --> 00:03:07,780
+can rely on future warnings that come there is an air raid alert in place at the moment we've just
+
+34
+00:03:07,780 --> 00:03:12,420
+heard the siren sound and there are explosions on the edge of the city so that demonstrates how
+
+35
+00:03:12,420 --> 00:03:18,500
+important this system is because not everybody can hear the sirens in the streets so they have a job on to
+
+36
+00:03:18,500 --> 00:03:24,340
+maintain faith in this system even at the best of times because the number of attacks is so relentless
+
+37
+00:03:24,340 --> 00:03:30,820
+and the amount of times those sirens sound each day lots of people have grown weary of it and
+
+38
+00:03:30,820 --> 00:03:36,100
+frankly have given up taking any action in response to it so officials already faced a challenge there now
+
+39
+00:03:36,100 --> 00:03:41,300
+they've got to rebuild faith and confidence so that the next time those alerts go off on people's phones
+
+40
+00:03:41,300 --> 00:03:46,260
+they do actually respond dan thanks for that joe what actually happened here and and are we seeing
+
+41
+00:03:46,260 --> 00:03:51,940
+a tit-for-tat scenario as well it feels that way it has all the hallmarks of a hacktivist attack so
+
+42
+00:03:51,940 --> 00:03:58,420
+activist hackers we've seen a lot of that in the ukraine conflict with amateur groups either ukrainian
+
+43
+00:03:58,420 --> 00:04:05,140
+or pro-ukrainian and obviously pro-russian as well on both sides using low skilled kind of hacks to carry
+
+44
+00:04:05,140 --> 00:04:11,140
+out loud and attention grabbing cyber attacks against each other that's what it looked like at first because
+
+45
+00:04:11,140 --> 00:04:15,380
+it's not the first time that a that a warning system has been hacked by hacktivists for example
+
+46
+00:04:15,380 --> 00:04:20,660
+but then you had this immediate retaliation with only only a few hours and i think that is a bit
+
+47
+00:04:20,660 --> 00:04:25,300
+strange in the kind of sort of shows the sort of murky world that we live in with cyber because
+
+48
+00:04:25,300 --> 00:04:28,980
+if you'd have been if you'd have been had the access to do that you would have done it before if
+
+49
+00:04:28,980 --> 00:04:33,380
+you were a kind of amateur hacktivist group so it kind of implies there's some kind of coordination
+
+50
+00:04:33,380 --> 00:04:38,900
+here whereby obviously the the russian the pro-russian hacktivists or hackers whoever they were
+
+51
+00:04:38,900 --> 00:04:43,620
+carried out the attack and then for some reason they wanted to go straight away as a retaliation
+
+52
+00:04:43,620 --> 00:04:52,260
+to so to show we can do it as well and uh i'm just about to talk to someone who's in her son uh dan
+
+53
+00:04:52,260 --> 00:04:58,260
+but to get your perspective from kiev the official reaction to what we've seen in the past few hours
+
+54
+00:04:58,260 --> 00:05:00,340
+in her son where the ceasefire has ended
+
